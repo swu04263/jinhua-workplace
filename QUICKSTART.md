@@ -1,6 +1,10 @@
 # 带着自己的问题来
 
-[在线体验](https://swu04263.github.io/jinhua-workplace/) · [下载 v0.7.1 安装包](https://swu04263.github.io/jinhua-workplace/downloads/v0.7.1/jinhua-workplace.zip) · [返回首页](README.md)
+[在线体验](https://swu04263.github.io/jinhua-workplace/) · [下载 v0.7.2 安装包](https://swu04263.github.io/jinhua-workplace/downloads/v0.7.2/jinhua-workplace.zip) · [返回首页](README.md)
+
+## 只想解决眼前的事
+
+打开[十个管理难题](https://swu04263.github.io/jinhua-workplace/questions/)，选最接近的一题。看完“什么情况会改变判断”，点“带着这道题去修改”。把已填入的示例改成自己的情境，预览后再复制。网址只含题目标识，不包含你的改写。若问题不在列表里，直接从首页提问。
 
 ## 免安装，先试一个条件
 
@@ -26,8 +30,8 @@
 
 ### 下载文件
 
-1. [下载完整安装包](https://swu04263.github.io/jinhua-workplace/downloads/v0.7.1/jinhua-workplace.zip)。SHA-256 为 `8d1eb1b716014c2a8b40a367ba5f3da313825fc3a509b4f453e2508793c80ffb`。
-2. 解压，保留整个 `jinhua-workplace` 文件夹。文件夹里应有 `SKILL.md`、`references/guide.md` 和 `NOTICE.md`。先阅读内容，再按所用工具的指令目录规则安装。若已有同名文件夹，先比较版本，保留自己的改动。
+1. [下载完整安装包](https://swu04263.github.io/jinhua-workplace/downloads/v0.7.2/jinhua-workplace.zip)。SHA-256 为 `c466248c707d035cc5211e9ffd8b027825e644457a1aac8ec71d6eb00cb85aa0`。
+2. 解压，保留整个 `jinhua-workplace` 文件夹。文件夹里应有 `SKILL.md`、`references/guide.md`、`references/questions.md` 和 `NOTICE.md`。先阅读内容，再按所用工具的指令目录规则安装。若已有同名文件夹，先比较版本，保留自己的改动。
 3. 例如，在 Codex 项目中可将整个文件夹放在项目根目录的 `.agents/skills/` 下。最终路径为 `.agents/skills/jinhua-workplace/SKILL.md`。重新打开项目或开始新对话，通过技能选择器选中它。
 4. 只需要试用时，随时可以从这个测试项目移除该文件夹。无需填写密钥或授权读取企业系统。
 
@@ -42,7 +46,11 @@ npx skills add swu04263/jinhua-workplace --skill jinhua-workplace -a codex
 
 如已下载仓库源码，可在仓库根目录运行 `npx skills add . --list` 核对本地识别结果。命令行联网依赖你的网络和所用工具。GitHub 自动生成的 Source code ZIP 包含整个项目，完整指令位于 `skills/jinhua-workplace/`。
 
+也可将安装命令中的 `-a codex` 换成 `-a claude-code` 或 `-a gemini-cli`。安装后另开会话，查看客户端的技能列表。安装器识别目录、客户端发现技能、模型在这一轮采用方法，是三件可以分别验证的事。若目录搜索暂时没有结果，直接用上方仓库地址安装。
+
 ### 怎样确认新版已生效
+
+输入“十个管理难题”，应能从 AI 提效、数据分析、流程优化等问题进入。再新开对话，不点技能，输入“专家下周转岗，手册写完了，新人遇到例外还是找他，怎么交接？”核对是否读取本技能、是否比较相反决定并安排新人独立判断。
 
 在新对话中选中技能，输入“试一题”。应出现招聘对标、合规助手、合同续签三个入口。选择动力优势，先试“等待审批”，再补充“两个团队招的岗位不同”。观察建议是否改为先核对可比性。
 
@@ -50,7 +58,7 @@ npx skills add swu04263/jinhua-workplace --skill jinhua-workplace -a codex
 
 > 备注：更多内容，可查阅《进化：AI时代HR的价值突围》第七章（合同续签助手）。
 
-再补充“系统已正确记录，两个团队都在等对方接手”。重点转向交接时，备注应改到第六章。检查自动触发请另开对话查看平台的调用记录。若看到旧内容，核对当前项目 SKILL.md 的版本为 0.7.1，并检查是否有同名旧副本。[更多试题](evals/README.md)
+再补充“系统已正确记录，两个团队都在等对方接手”。重点转向交接时，备注应改到第六章。检查自动触发请另开对话查看平台的调用记录。若看到旧内容，核对当前项目 SKILL.md 的版本为 0.7.2，并检查是否有同名旧副本。[更多试题](evals/README.md)
 
 ## 读完一章，带着问题回来
 

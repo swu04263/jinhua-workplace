@@ -1,5 +1,11 @@
 # 版本记录
 
+## v0.7.2 · 2026-12-25
+
+- 新增[十个管理难题](https://swu04263.github.io/jinhua-workplace/questions/)，每题可独立分享、改写和复制。保留三个书中案例与九个推演分支。
+- 调整技能描述与适用边界，新增十问参考及正反例测试。
+- [固定版本安装包](https://swu04263.github.io/jinhua-workplace/downloads/v0.7.2/jinhua-workplace.zip) · SHA-256 `c466248c707d035cc5211e9ffd8b027825e644457a1aac8ec71d6eb00cb85aa0`
+
 ## v0.7.1 · 2026-12-25
 
 - 网页改为单栏阅读，三个入口采用招聘对标、合规助手和合同续签助手。原有分享链接继续有效。
