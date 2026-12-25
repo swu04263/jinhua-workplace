@@ -54,43 +54,42 @@ nav span{display:block;color:var(--soft);font:400 15px/1.6 "PingFang SC","Micros
 .mini{display:none}
 nav [aria-pressed=true]{background:linear-gradient(transparent,#f5cf8712);color:var(--gold);box-shadow:inset 0 -2px var(--gold)}
 nav [aria-pressed=true] span{color:var(--ivory)}
-.scene,.read{display:grid;grid-template-columns:1fr 1.05fr;gap:7%;padding:clamp(27px,3vw,55px) 2%}
-.scene>section,.read>section{min-width:0}
-.caps,.result strong,#again b{color:var(--gold);font-size:14px;letter-spacing:.05em}
-h2,h3,blockquote{font-family:var(--serif);font-weight:650;line-height:1.5}
-h2{font-size:clamp(26px,2.35vw,38px);white-space:pre-line;margin:10px 0}
-h3{font-size:22px}
-#opening{margin-bottom:23px}
-blockquote{border-left:2px solid var(--gold);padding-left:16px;margin:13px 0;font-size:19px;line-height:1.8}
-#logic,#judge,#after,#carry,#verify,.read p,#model p{color:var(--soft);font-size:15px}
-#forks{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 20px}
-#forks button{font-size:14px;border-radius:22px;border:1px solid #45655c;padding:8px 15px}
-#forks [aria-pressed=true]{color:var(--gold);border-color:#d4b379;background:#f6ce8810}
-#fact{font-weight:600;margin-bottom:9px}
-.result{background:#103733;border-radius:10px;padding:17px 20px;margin:18px 0 12px}
-.result p,#model p{margin-top:9px}
-#again{margin-top:22px;border-top:1px solid var(--line)}
-#again b,#kept{display:block;margin:13px 0 6px}
-.footnote,.read .footnote,#model .footnote{color:#9fb6ac;font-size:13px;margin-top:13px}
-.lead,#model,footer{border-top:1px solid var(--line);padding:21px 2%;border-bottom:0}
-.read{border-top:1px solid var(--line);padding-bottom:26px}
-.read h3{margin:6px 0 10px}
-.read small{display:block;margin-top:10px}
+.scene{width:min(100%,820px);margin:clamp(28px,3vw,48px) auto 32px}
+.caps,.result strong{color:var(--gold);font-size:14px;letter-spacing:.07em}
+h2,h3,blockquote{font:650 21px/1.5 var(--serif);text-wrap:balance}
+h2{font-size:clamp(26px,2.45vw,36px);margin:8px 0 12px}
+#opening{color:#d3e0d9;font-size:17px;line-height:1.95}
+blockquote{color:var(--gold);border-left:2px solid;padding-left:16px;margin:20px 0 28px;font-size:20px}
+.practice{border-top:1px solid var(--line);padding-top:22px}
+h3{margin:4px 0 14px}
+#forks{display:flex;gap:10px;margin-bottom:16px}
+#forks button{font-size:15px;border-radius:22px;border:1px solid #55736b;padding:9px 22px}
+#forks [aria-pressed=true]{background:var(--gold);color:#102c28;font-weight:650;border-color:var(--gold)}
+.result{background:#103733;border-radius:12px;padding:22px 26px}
+#fact{font-size:19px;font-weight:650}
+#judge,#verify,#answer,#out{margin-top:8px;color:#d3e0d9}
+#verify{font-size:15px;color:var(--soft)}
+#verify:before{content:"怎么验证　";color:var(--gold)}
+details{border-top:1px solid var(--line);margin-top:16px;padding-top:14px}
 summary{color:var(--gold)}
-#model p{max-width:72em}
-#use{display:block;margin:14px auto}
-.endlinks{text-align:center;margin:22px auto 32px}
+#copy{margin-top:12px;text-decoration:underline}
+.footnote{font-size:13px;color:#aec4bb;margin-top:14px}
+#check{margin:22px 0;padding-bottom:16px;border-bottom:1px solid var(--line)}
+#check summary{color:var(--ivory)}
+#use{display:block;margin:36px auto 0}
+.endlinks{text-align:center;margin:20px auto 32px}
+footer{border-top:1px solid var(--line)}
 footer{font-size:13px;padding-inline:0}
 dialog{color:var(--ivory);background:var(--bg);border:1px solid #61776b;width:min(630px,94%);border-radius:14px;padding:22px}
 dialog::backdrop{background:#001312bd}
 #preview{width:100%;height:40vh;margin:12px 0;background:#103330;padding:14px;border-radius:8px}
 #toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--ivory);color:var(--bg);font-size:15px;border-radius:8px;padding:13px 19px;width:max-content;max-width:92%;box-shadow:0 6px 23px #0017}
 @media(max-width:1050px){
-.wrap{width:94%}.hero{gap:2%}#pad{padding:0}#mode{margin-bottom:14px;font-size:22px}.actions{margin:15px 0 10px}.input{padding:11px 15px;gap:8px}.hint{font-size:12px}.solid{font-size:15px;padding:10px 18px}.scene,.read{gap:5%}nav span{font-size:14px}nav button{font-size:20px}.scene,.read,.lead,#model{padding-inline:1%}}
+.wrap{width:94%}.hero{gap:2%}#pad{padding:0}#mode{margin-bottom:14px;font-size:22px}.actions{margin:15px 0 10px}.input{padding:11px 15px;gap:8px}.hint{font-size:12px}.solid{font-size:15px;padding:10px 18px}nav span{font-size:14px}nav button{font-size:20px}}
 @media(max-width:800px){
-.wrap{width:min(92%,600px)}header{padding:13px 0;gap:5px}header small{gap:14px;font-size:12px}.brand{font-size:16px;gap:6px}.brand svg{width:20px}.hero,.scene,.read,footer{display:block}.hero{margin:15px 0 24px}#pad{padding:0 2px;margin-top:22px}#mode{font-size:21px}.input{padding:11px 14px}.actions{gap:14px;margin:14px 0 10px}.solid{padding:10px 19px}nav button{font-size:17px;letter-spacing:0;padding:14px 0}.scene section+section,.read section+section{border-top:1px solid var(--line);margin-top:22px;padding-top:20px}h2{font-size:26px}h3{font-size:20px}blockquote{font-size:18px}#forks button{padding:8px 12px}.spaced{align-items:start;flex-direction:column;gap:5px}footer span{display:block}#forks{gap:6px}}
+.wrap{width:min(92%,600px)}header{padding:13px 0;gap:5px}header small{gap:14px;font-size:12px}.brand{font-size:16px;gap:6px}.brand svg{width:20px}.hero,footer{display:block}.hero{margin:15px 0 24px}#pad{padding:0 2px;margin-top:22px}#mode{font-size:21px}.input{padding:11px 14px}.actions{gap:14px;margin:14px 0 10px}.solid{padding:10px 19px}nav button{font-size:17px;letter-spacing:0;padding:14px 0}.result{padding:16px}h3,blockquote{font-size:18px}#opening{font-size:16px}#forks button{padding:9px 0;flex:1;font-size:14px}#forks{gap:6px}.scene .spaced{flex-wrap:wrap}footer span{display:block}#forks{gap:6px}}
 @media(max-width:610px){.full{display:none}.mini{display:block;font-size:13px;margin-top:3px}}
-@media(max-width:370px){#question{font-size:16px}.input{padding-inline:10px}.input svg{width:17px}nav button{font-size:15px}.brand{font-size:15px}header small{gap:8px}.hint{font-size:12px}.solid{font-size:14px}.actions{gap:6px}.endlinks{font-size:12px}#forks button{font-size:13px;padding-inline:9px}}
+@media(max-width:370px){#question{font-size:16px}.input{padding-inline:10px}.input svg{width:17px}nav button{font-size:15px}.brand{font-size:15px}header small{gap:8px}.hint{font-size:12px}.solid{font-size:14px}.actions{gap:6px}.endlinks{font-size:12px}#forks button{font-size:13px}.caps{font-size:12px}}
 </style></head><body>
 <div class="wrap">
 <noscript>请开启 JavaScript 体验练习，或直接看<a href="https://github.com/swu04263/jinhua-workplace/blob/main/QUICKSTART.md">纯文字快速使用指南</a>。</noscript>
@@ -110,23 +109,24 @@ dialog::backdrop{background:#001312bd}
 <p class="hint" id="tips">隐去敏感信息，复制后粘贴到常用 AI 继续对话。</p>
 </section></div>
 <nav id="nav" aria-label="选择练习"></nav>
-<article class="scene">
-<section><div><span class="caps" id="line"></span></div>
-<h2 id="title"></h2><p id="opening"></p>
-<div class="caps">先说这一句</div><blockquote id="first"></blockquote><p id="logic"></p><p class="footnote" id="firstNote"></p><button id="quick" class="tiny" style="margin-top:14px;text-decoration:underline">复制这道题的问法</button></section>
-<section><h3 id="label"></h3>
-<div id="forks" aria-label="换个条件"></div>
-<div aria-live="polite"><p id="fact"></p><p id="judge"></p>
-<div class="result"><div class="row"><strong id="outLabel"></strong><button id="copy" class="tiny">复制正文</button></div><p id="out"></p></div>
-<p id="after"></p><div id="again"><b>这一次，组织留下了什么？</b><strong id="kept"></strong><p id="verify"></p><b>下一次，换个人还能办成吗？</b><p id="carry"></p></div><p class="footnote" id="readingNote"></p></div>
-</section></article>
-<div class="spaced lead" style="margin:18px 1px 0;flex-wrap:wrap"><p id="bridge" style="font-weight:600"></p><button id="link" class="tiny"></button></div><div class="reading"><div class="read"><section><div class="caps">回到《进化》 · 书中案例转述</div><h3 id="book"></h3><p id="blurb"></p><small id="ref"></small></section>
-<section><div class="caps">换一道题，自己试一次</div><h3 id="train"></h3><details id="check"><summary>对照思路</summary><p id="answer"></p><p class="footnote" id="answerNote"></p></details></section></div>
-<details id="model"><summary>同样用 AI，第 101 次调派谁更有把握？</summary>
-<p>一家企业留下了一百条审批记录，另一家还知道谁按时到了、原店是否缺岗、哪种替补有效。下一次开店，后者有机会更早发现人手冲突。</p>
-<p><b>硬支撑</b>　用产品确认到岗，让流程接住例外，让系统记录结果。</p><p><b>软支撑</b>　让店长愿意支援、一线会判断、计分承诺有人兑现。</p><p><b>数据驱动</b>　算法、算力和数据共同支撑 AI。用真实记录交付事实、支持决策、对标差距，检验行动带来的改变。</p>
-<p class="footnote">备注：更多内容，可查阅《进化：AI时代HR的价值突围》第二章（构建数据驱动型组织）。</p></details>
-<button class="solid" id="use">带着我的问题试一试 ↑</button><p class="endlinks"><a href="https://github.com/swu04263/jinhua-workplace/blob/main/BOOK.md">从问题找章节</a>　·　<a href="downloads/jinhua-workplace.zip?v=070" download>下载 Skill</a>　·　<a href="https://github.com/swu04263/jinhua-workplace/blob/main/CONTRIBUTING.md">提一个反例</a></p></div></main>
+<article class="scene" aria-labelledby="title">
+<div class="caps" id="line"></div>
+<h2 id="title"></h2>
+<p id="opening"></p>
+<blockquote id="insight"></blockquote>
+<div class="practice">
+<div class="caps">情境推演 · 选一个条件，看看建议怎么变</div>
+<h3 id="label"></h3>
+<div id="forks" role="group" aria-labelledby="label"></div>
+<div class="result" aria-live="polite">
+<p id="fact"></p><p id="judge"></p><p id="verify"></p>
+<details id="script"><summary>和同事沟通时，可以这样说</summary><p id="out"></p><button id="copy" class="tiny">复制这段话</button></details>
+</div>
+<p class="footnote" id="readingNote"></p>
+<details id="check"><summary id="train"></summary><p id="answer"></p><p class="footnote" id="answerNote"></p></details>
+<div class="spaced"><button id="quick" class="tiny">复制这道题，和 AI 继续推演</button><button id="link" class="tiny"></button></div>
+</div></article>
+<div><button class="solid" id="use">带着我的问题试一试 ↑</button><p class="endlinks"><a href="https://github.com/swu04263/jinhua-workplace/blob/main/BOOK.md">从问题找章节</a>　·　<a href="downloads/jinhua-workplace.zip?v=070" download>下载 Skill</a>　·　<a href="https://github.com/swu04263/jinhua-workplace/blob/main/CONTRIBUTING.md">提一个反例</a></p></div></main>
 <footer><span>《进化：AI时代HR的价值突围》 · v0.7.0</span><span id="status">提问在本机整理，本站不接收输入内容</span></footer></div>
 <dialog id="dialog"><div class="row"><strong id="dlgtitle">提问预览</strong><button id="close">关闭</button></div><textarea readonly id="preview" aria-label="提问内容"></textarea><small>可在框内长按全选后复制。请只向获准使用的平台提交脱敏信息。</small><button id="cp2" class="solid" style="margin-top:12px;width:100%">复制以上内容</button></dialog>
 <div role="status" id="toast" hidden></div>
@@ -134,220 +134,115 @@ dialog::backdrop{background:#001312bd}
 'use strict';
 const DATA=[
  {
-  "id": "01",
-  "name": "老板要数",
-  "who": "HRBP · 数据分析",
-  "short": "老板问离职率，先回哪句？",
-  "title": "老板只问了一个数，\n你会先回哪一句？",
-  "line": "决定查什么",
-  "open": "“最近离职率怎么样？”老板的微信只有这几个字。下午就要开会，你还有十分钟。",
-  "first": "我先按原口径核对离职率和同期变化。您是想看整体稳不稳，还是有哪个团队需要重点看？",
-  "logic": "先让对方知道，即使他来不及回消息，工作也能往前走。下一句话才用来分辨，会上要决定什么。",
-  "label": "老板又回了一句",
+  "id": "07",
+  "adv": "动力优势",
+  "name": "看见差距",
+  "why": "什么差距能让团队主动改？",
+  "ref": "第二章",
+  "line": "招聘周期对标",
+  "title": "招聘已经达标，为什么还要改？",
+  "blurb": "调研中，整体招聘周期在合理范围内。拆到部门看，有的平均要 45 天，有的只需约 30 天。快的部门提前预判缺口、用好内推和人才库，还把部分面试与审批并行安排。",
+  "method": "平均数让人安心。看见同事在哪一步做得更好，团队才知道从哪里追。",
+  "label": "换成你的团队，差距可能出在哪儿？",
   "cases": [
    [
-    "只填月报",
-    "“财务催月报，只缺这个数字。”",
-    "按月报既定口径给数，核对时间范围、人数和分母。到此为止。",
-    "发给老板",
-    "本月离职率为【填入已核实的数值】。",
-    "发出前填入已核实的数字。若口径变了，简要说明变化。数字未核实，就先告知还在核对。"
+    "等待审批",
+    "先把两份招聘记录放在一起。",
+    "假设两边招的是同类岗位，一边面试结束才发起审批，另一边提前准备了材料。把等待时间单独标出来，请团队选一步试改。",
+    "下次招聘，哪些材料能在面试期间备齐？我们保留必要审批，试一轮后一起看候选人少等了几天。",
+    "比较同类岗位从面试到答复的天数，同时看候选人退出的情况。"
    ],
    [
-    "要定开店日",
-    "“下月两店要同一天开，人招齐了，我担心没人带新人。”",
-    "先把两张排班表叠起来。假如同一位师傅被排进两家店的同一班，就算两张表各自满员，开业那天也会有一家店没人带教。",
-    "会上用的新表头",
-    "门店｜开业首班｜需带教人数｜合格师傅代号｜确认时段｜跨店冲突｜替补到位时间",
-    "撞班，先核实能否错峰或调派。无人能带，比较跨区支援和改期。还要检查调出店是否因此缺岗。"
+    "启动太晚",
+    "把起点往前移到第一次知道缺口的那天。",
+    "假设两个团队收到申请后的速度相近，但一个团队早就知道有人要轮岗。先让业务和招聘一起找出这个信号出现的时间。",
+    "下次人员调整，能否在需求正式提出前，先把可能出现的空缺告诉招聘同事？我们可以提前盘点候选人。",
+    "看相似岗位实际空缺了多久，避免仅靠推迟录入缩短账面周期。"
    ],
    [
-    "正在扩张",
-    "“扩张期流动高，我能接受。我想知道什么时候会撑不住。”",
-    "把可承受的人员更替和关键能力损失分开。把首轮试错、骨干负荷和交付波动放在一起。",
-    "给经营会的建议",
-    "建议先看最近几批新人留下了多少合格人手、带教占用了多少骨干时间、哪些交付因此受影响，再决定调整选人还是扩张节奏。",
-    "不要用同一个总体离职率给所有门店下结论。请业务先明确哪项交付底线不能失守。"
+    "岗位不同",
+    "先收回排名，找一个公平的参照。",
+    "假设一边在招稀缺专家，另一边在批量招新人。直接要求两边都做到 30 天，会让讨论停在解释差异上。",
+    "我们先按岗位类别、职级和地区重新比较。如果仍有差距，再请用时短的团队分享一笔具体记录。",
+    "看同类岗位的差距是否依然存在。样本太少时，先复盘个案。"
    ]
   ],
-  "saying": "动手算之前，先想清楚，数字高和低会让人做出什么不同的决定。",
-  "book": "报告翻到第七页，老板为什么合上了资料？",
-  "blurb": "书中团队花两周研究如何降低离职率，负责人却把一定程度的流动看作扩张的代价。团队随后重新研究选人试错成本、人员结构承压和管理代价。",
-  "ref": "第三章 · 校样 79–80 页　/　第四章 · 157–158 页",
-  "train": "如果总离职率下降了，离开的却大多是带教师傅，你还会在会上报喜吗？",
-  "answer": "可以报告总离职率下降，但要另查未来班次有没有合格的替补。若带教已补齐，不必把每一次骨干流动都说成危机。",
-  "method": "先听出需要我交付一项数字，还是用它做决策。只为例行交付时按需结束。用途不明时，先给不等对方回复也能做的核查，再问一句能区分用途的话。需要分析时，用一条会改变选择的证据重写表头。不要假定离职、开店或其他预设背景。",
-  "placeholder": "老板刚发来一句话……我需要在会上……",
-  "note": "查什么，取决于会上要作的决定。",
-  "hook": "老板问“最近离职率怎么样”，我差点又做了一套没人会用的图。",
-  "share": "请用《进化》中从数据交付追到经营决定的思路，陪我处理一次取数。先问我对方原话。听完先给一句能发的回复，说明我会先核实什么。只要例行数字就收住。要作决定，再帮我看哪一项数据会让我改主意。一次只问一件事。\n每轮回复（包括首次追问、补充、改判、最终建议）最末另起一行写且只写一条“备注：更多内容，可查阅《进化：AI时代HR的价值突围》第X章（主题）。”每次按本轮决定重选一章，用以下对应的中文章号和主题替换占位，不编页码。主题为导读概括。情况未明选第二章。代拟消息、表格或数字单独成段，备注始终放在可复制正文外。\n第一章衡量价值变化，第二章构建数据驱动型组织，第三章数据交付与对标，第四章从经营决策倒推分析，第五章从使用现场改进产品，第六章流程交接与等待，第七章系统状态与业务事实，第八章变革意愿与阻力，第九章知识传承与能力建设，第十章产品、运营与开发协同。",
-  "bridge": "如果两家店果真撞了班，谁能借出一位师傅？",
-  "link": "再看支援名单交齐了 →",
-  "adv": "能力优势",
-  "why": "换一个人，还能做出好判断吗？",
-  "focus": "如何把一个数字变成一句能用于决策的话？",
-  "further": "备注：更多内容，可查阅《进化：AI时代HR的价值突围》第四章（从经营决策倒推分析）。",
-  "take": [
-   [
-    "统一口径，省去下一次返工",
-    "记录统计范围、截止时间和复核人。对照下次月报，看是否仍需追问同一口径。",
-    "备注：更多内容，可查阅《进化：AI时代HR的价值突围》第三章（数据交付与对标）。"
-   ],
-   [
-    "把判断留在排班表里",
-    "加一列跨店时段冲突，标出谁能调班。下次看冲突是在开店前被发现，还是到岗后才暴露。",
-    "备注：更多内容，可查阅《进化：AI时代HR的价值突围》第四章（从经营决策倒推分析）。"
-   ],
-   [
-    "找到业务真正承受不了的损失",
-    "让店长用缺岗时长和替补到位情况检验风险线。总离职率变好时，也查一次关键班次。",
-    "备注：更多内容，可查阅《进化：AI时代HR的价值突围》第四章（从经营决策倒推分析）。"
-   ]
-  ]
+  "train": "如果两个部门都用了 30 天，还值得对标吗？",
+  "answer": "值得。一个部门的候选人可能一直在等面试，另一个部门却在等审批。拆开相同的总时长，双方都可能找到值得借鉴的做法。"
  },
  {
-  "id": "07",
-  "name": "会后不动",
-  "who": "业务负责人 · 变革项目",
-  "short": "全票通过，为什么没人动？",
-  "title": "会上全票通过，\n第一单却没人接。",
-  "line": "决定谁先动",
-  "open": "各区都同意支援新店，名单也交齐了。过了两周，还没有一个人到岗。负责人准备在周一的会上点名。",
-  "first": "我先不催进度，想跟你把上次的情况走一遍。最近有没有收到过具体到门店和班次的支援请求？",
-  "logic": "私下找第一家可能派人的门店。若收到过请求，就请店长还原当时停下的那一步。只有名单，没有需求，暂时无法判断执行意愿。",
-  "label": "听听店长怎么说",
+  "id": "01",
+  "adv": "能力优势",
+  "name": "独立判断",
+  "why": "专家不在，一线能决定到哪一步？",
+  "ref": "第二章",
+  "line": "合规助手",
+  "title": "刚培训过，遇到问题怎么还要问总部？",
+  "blurb": "员工拒绝调岗，这类情况一线 HR 未必经常遇到。书中的“合规助手”让 HR 逐项回答关键问题，提示风险等级和是否需要专家复核。发现判断偏差时，系统还会推送针对性指引。",
+  "method": "把专家会问的问题，放到一线要做决定的那一刻。",
+  "label": "一线同事来求助，你会先给他什么支持？",
   "cases": [
    [
-    "还没来单",
-    "“只有一张候选名单，没人告诉我哪天、哪家店、缺哪个班。”",
-    "现在没有足够证据判断执行意愿。先让接收店发出一笔能被答复的请求。",
-    "发给申请方",
-    "请先发来一个确实缺人的班次，写清门店、时间和所需能力。我们据此逐项确认能否支援，排不开的也请留下具体原因。",
-    "第一笔明确需求出现之前，“零派出”不能用来评价店长。"
+    "事实不全",
+    "先给一张核对清单。",
+    "如果记录里只有“员工不同意”，直接给处理意见容易把推测当成事实。先分清双方各自说了什么、还有哪些材料待核实。",
+    "请先把调整方案、沟通记录和对方反馈分开整理，缺失的地方标为待确认。我们核完事实，再判断谁有权决定下一步。",
+    "换一位同事接手，看他能否区分已核实的情况和单方陈述。"
    ],
    [
-    "借人会扣分",
-    "“上次我放了人，自己店里缺岗被扣分。说好会调整，后来没人提了。”",
-    "此刻先行动的人是能决定考核规则的人。协调者先还原已发生的代价，用一笔记录争取具体裁决。",
-    "给运营总监",
-    "上次有门店支援后因缺岗被扣分。这次放人前，能否请您明确经批准的支援在过渡期如何计分？我来跟进首单复核。",
-    "把规则说明交给试点店。核对实际到岗、原店服务和下次计分是否一致。未获授权前不承诺免扣。"
+    "超出授权",
+    "让一线知道该停在哪里。",
+    "如果自评已触发专家复核条件，一线可以整理证据、说明疑点，保留最终决定给有权限的人。",
+    "这件事已触发复核条件。请把已确认的事实和仍有分歧的地方交给指定专家，并确认由谁、何时反馈。复核前先不承诺结果。",
+    "抽查应升级的事项有没有遗漏，已提交的事项有没有等到明确答复。"
    ],
    [
-    "放人没权限",
-    "“我愿意借，排班也调好了，但最后一步只有大区能确认。”",
-    "请大区指定本单有权确认的人。若原流程本就有授权，查是否缺账号权限或没人收到待办。",
-    "一笔可以兑现的约定",
-    "这次由门店提交可支援时段，请大区指定确认人。接收店反馈实际到岗，无法兑现时回到当班负责人协调。",
-    "如同类订单反复遇到相同阻塞，再评估授权边界。不能因这次着急就跳过必要确认。"
+    "反复误判",
+    "把辅导放在最容易选错的那一步。",
+    "如果几位同事总在同一个问题上分歧，先让专家找出改变结论的那条事实，配一组只差这一点的例子。",
+    "请用两个相近的情形，演示哪一条事实会改变复核要求。下次遇到类似问题，让经办人先说出自己的依据。",
+    "用一个没见过的案例，看经办人能否独立说出判断理由和升级条件。"
    ]
   ],
-  "saying": "找出第一个要为改变付代价的人，再看谁能先把承诺兑现。",
-  "book": "看板省了很多工，为什么还会有人不愿上线？",
-  "blurb": "书里写到，数据透明让报表更容易制作，也让差错更快暴露，改变了原有的裁量空间。管理者可能已经讨论数月，一线员工却刚刚听到消息。这些都是要核实的线索。",
-  "ref": "第八章 · 校样 325–332、339–340 页",
-  "train": "如果计分规则已经调整，试点店也按新口径拿到了月评，其他店还是没动，下一步查什么？",
-  "answer": "找一笔已经发出的真实请求，核对是否有可支援的班次、人员和相应权限。若都具备，再讨论已经约定但未履行的责任。",
-  "method": "区分表态、实际触发机会和第一步行动。回放最近一笔，先核实能否照做，再找谁承担新增成本、谁有权改条件。分清协调者和能拍板的人。给一句能开口的话和一次可验证的首单约定，不能凭沉默推断动机。",
-  "placeholder": "会上我们约定……后来我发现……我能决定的只有……",
-  "note": "谁先动，取决于谁能改变行动条件。",
-  "hook": "会上一致同意，会后第一单没人接。周一你会点名，还是先去找一个人？",
-  "share": "请用《进化》中区分变革和过渡的思路，帮我处理一次会后没人行动的事。先问我会上约定了什么。再查有没有实际机会、第一步停在哪儿、谁还背着旧责任。别猜动机。最后给我一句私下能开口的话和一个下次能验证的约定。一次只问一件事。\n每轮回复（包括首次追问、补充、改判、最终建议）最末另起一行写且只写一条“备注：更多内容，可查阅《进化：AI时代HR的价值突围》第X章（主题）。”每次按本轮决定重选一章，用以下对应的中文章号和主题替换占位，不编页码。主题为导读概括。情况未明选第二章。代拟消息、表格或数字单独成段，备注始终放在可复制正文外。\n第一章衡量价值变化，第二章构建数据驱动型组织，第三章数据交付与对标，第四章从经营决策倒推分析，第五章从使用现场改进产品，第六章流程交接与等待，第七章系统状态与业务事实，第八章变革意愿与阻力，第九章知识传承与能力建设，第十章产品、运营与开发协同。",
-  "bridge": "店长答应借人，审批也过了，怎么算支援兑现？",
-  "link": "再看最后那张表 →",
-  "adv": "动力优势",
-  "why": "如果你不催，谁会主动改善？",
-  "focus": "谁为改变付出了额外代价？",
-  "further": "备注：更多内容，可查阅《进化：AI时代HR的价值突围》第八章（变革意愿与阻力）。",
-  "take": [
-   [
-    "让第一笔需求找得到人",
-    "申请方写清时段和能力，接收人回执。下周把没有需求和有单未接分开统计。",
-    "备注：更多内容，可查阅《进化：AI时代HR的价值突围》第六章（流程交接与等待）。"
-   ],
-   [
-    "让承诺经得起一次月结",
-    "记录支援、实到、原店缺口和最终计分。若承诺未兑现，先修正规则执行，再评价配合意愿。",
-    "备注：更多内容，可查阅《进化：AI时代HR的价值突围》第八章（变革意愿与阻力）。"
-   ],
-   [
-    "把权限交接写进待办",
-    "核对谁获授权、谁收到请求、谁能处理例外。下一单看等待发生在哪一段，不能擅自越权。",
-    "备注：更多内容，可查阅《进化：AI时代HR的价值突围》第六章（流程交接与等待）。"
-   ]
-  ]
+  "train": "上报总部的次数少了，就能证明一线能力提高了吗？",
+  "answer": "还要回看那些没有上报的事项。让专家独立复核一批，确认一线既能接住常规问题，也能认出必须升级的例外。"
  },
  {
   "id": "10",
-  "name": "停不停表",
-  "who": "运营主管 · 数字化负责人",
-  "short": "系统上线了，Excel 能停吗？",
-  "title": "明天就停掉旧表，\n哪件事会先出错？",
-  "line": "决定改哪一步",
-  "open": "调派系统已上线半年。总部想停用各区的 Excel，最熟练的店长却一直留着一份。你只能找他谈十分钟。",
-  "first": "不用发原表。上次你亲手补的那一格，要是空着，会让你做错哪个决定？",
-  "logic": "无需传原表。先听一行记录从哪里来、谁补了什么、谁据此行动。确认这张表有没有承接一件系统尚未完成的事。",
-  "label": "这张表多了哪一列",
+  "adv": "精力优势",
+  "name": "聚焦例外",
+  "why": "哪些事值得人亲自跟进？",
+  "ref": "第七章",
+  "line": "合同续签助手",
+  "title": "系统已经发了提醒，HR 还要逐个催吗？",
+  "blurb": "合同到期前 30 天，员工收到一张任务卡，能在同一入口查看须知、阅读合同并签署。系统记录流程停在哪一步。少数需要线下签署的情况，会单独进入 HR 的待办日程。",
+  "method": "让系统跟进每一份合同，把人的时间留给真正需要帮助的人。",
+  "label": "同样显示“未完成”，你会先做什么？",
   "cases": [
    [
-    "到岗回执",
-    "“系统里的完成是审批通过。我补的是人到了没有，没到就要找替补。”",
-    "暂停一刀切停表。审批和到岗是两个事件。先明确接收店确认、未到岗处理和替补结果，再验证能否撤掉手工记录。",
-    "可交给产品经理的需求",
-    "审批通过后显示“待到岗”。接收店确认后才增加实到人数。到点没确认，提醒当班负责人核实。确有缺口再找替补，替补实际到岗后才关闭缺口。",
-    "验两单。一单正常到岗，另一单临时缺席、替补答应后又迟到。未确认只能算待核，不能算爽约。两单都能脱离旧表处理，才考虑停列。"
+    "尚未打开",
+    "先确认提醒有没有送到。",
+    "如果一批员工都没打开任务卡，先抽查消息送达和入口权限。入口有问题时，多发一次提醒只会重复同一个错误。",
+    "请先抽查几位同事能否收到并打开任务卡。入口正常后，再单独联系临近到期、仍未处理的同事。",
+    "记录实际打开率和人工联系次数，同时检查有没有临期遗漏。"
    ],
    [
-    "领导只看旧表",
-    "“数据系统里都有，一字不改。周会上领导只认那张固定格式。”",
-    "先对一笔正常单和一笔例外单，核实口径、时点和权限一致。把要保留的版式和可取消的重复填报分开。",
-    "请周会主持人确认",
-    "下次周会能否用系统导出同版式的表？我们先核对两笔，确认内容一致后，建议停掉一线重复抄录。",
-    "若领导仍要求两套同时报，先确认谁有权撤销旧要求。"
+    "签署中断",
+    "先走一遍员工刚才走过的路。",
+    "如果多人都停在签署确认页，让产品同事复现问题。对临期事项安排专人接手，避免等待系统修复期间失去跟进。",
+    "几位同事都停在确认页。请协助复现并反馈处理进度，我来逐件确认临期事项有没有人接手。",
+    "看修复后同一步骤的中断是否减少，员工有没有改去线下重复办理。"
    ],
    [
-    "只做试算",
-    "“我只用获准的表格试排三种班次，最后一版才回到系统。”",
-    "若只是合规的临时推演，正式结果、责任和变更都可在系统查到，可以保留试算。先核查权限和存放方式。",
-    "给总部的建议",
-    "正式排班以系统为准。保留获准的临时试排，不另建正式台账。改班结果回写系统，按既定权限和保存规则管理。",
-    "若这张表实际决定了人员安排而系统没有记录，就要重新界定正式记录。遇未经授权的敏感数据流转先按规定处置。"
+    "需要线下办",
+    "只把真正的例外交给人。",
+    "如果已经确认要线下签署，继续推送线上签署提醒会增加双方的工作。把经办人、约定时间和办理结果放到同一条待办里。",
+    "这份合同需要线下办理，请指定一位同事约好签署时间，办完后更新结果。常规线上件仍由系统跟踪。",
+    "核对线下件是否全部有人负责，再看 HR 和员工合计花了多少时间。"
    ]
   ],
-  "saying": "停表之前，先找出那一格数据替组织守住了什么。",
-  "book": "统一了线上入口，为什么还保留线下签署？",
-  "blurb": "《进化》里的合同续签助手把流程放到统一入口。少数需要线下签署的情况仍然保留，系统生成待办并同步给 HR 跟进。入口可以统一，履行方式可以有例外。",
-  "ref": "第五章 · 校样 211 页　/　第七章 · 287–289、305–308 页",
-  "train": "假如系统已有“到岗”这一栏，店长还在抄，下一步该查什么？",
-  "answer": "跟着一单核实该栏究竟由谁填、何时更新、当班人能否看见。字段存在、及时可见和足以行动是三件事。",
-  "method": "从最近一次真实操作还原表里多了什么、谁据此做哪个决定。分清缺事件、反馈太晚、权限、重复上报、必要例外和授权试算。给出可停、暂留或应补的具体理由，用正常一单和例外一单验证。不要索取原表，不默认停用或照搬进系统。",
-  "placeholder": "这张旧表还要填……系统里能看到……我明天要决定……",
-  "note": "停什么，取决于哪项判断还离不开它。",
-  "hook": "系统上线半年，最能干的主管还留着一张 Excel。明天能停吗？",
-  "share": "请用《进化》中从使用现场检验系统价值的思路，帮我判断该不该停一张旧表。先问上次手工补的一格影响什么决定，不要我上传文件。分清重复要求、临时试算和未完成的工作。给出可停、暂留或要补的理由，再用正常和例外各一单检验。一次只问一件事。\n每轮回复（包括首次追问、补充、改判、最终建议）最末另起一行写且只写一条“备注：更多内容，可查阅《进化：AI时代HR的价值突围》第X章（主题）。”每次按本轮决定重选一章，用以下对应的中文章号和主题替换占位，不编页码。主题为导读概括。情况未明选第二章。代拟消息、表格或数字单独成段，备注始终放在可复制正文外。\n第一章衡量价值变化，第二章构建数据驱动型组织，第三章数据交付与对标，第四章从经营决策倒推分析，第五章从使用现场改进产品，第六章流程交接与等待，第七章系统状态与业务事实，第八章变革意愿与阻力，第九章知识传承与能力建设，第十章产品、运营与开发协同。",
-  "bridge": "如果报表只统计审批通过的支援人数，开业前该重查什么？",
-  "link": "再看老板要的数字 →",
-  "adv": "精力优势",
-  "why": "省下的时间用在了哪里？",
-  "focus": "停掉这张表，谁的工作会变得更难？",
-  "further": "备注：更多内容，可查阅《进化：AI时代HR的价值突围》第七章（系统状态与业务事实）。",
-  "take": [
-   [
-    "让系统分清审批和实到",
-    "保留待确认状态和替补记录。少抄一遍表之后，核对临时缺席是否仍有人发现和接手。",
-    "备注：更多内容，可查阅《进化：AI时代HR的价值突围》第七章（系统状态与业务事实）。"
-   ],
-   [
-    "真正撤掉一次搬运",
-    "让主持人试用一次系统导出。核对两端总耗时，避免将门店的工作转移给后台。",
-    "备注：更多内容，可查阅《进化：AI时代HR的价值突围》第六章（流程交接与等待）。"
-   ],
-   [
-    "为必要的试算留出空间",
-    "保留获准的试排方式，标明正式版本的生效点。下一次换班检查是否误用了试算结果。",
-    "备注：更多内容，可查阅《进化：AI时代HR的价值突围》第五章（从使用现场改进产品）。"
-   ]
-  ]
+  "train": "HR 少发了很多邮件，员工却开始四处找人。精力省下来了吗？",
+  "answer": "把员工找入口、重复提交和主管代为协调的时间也算上。再看腾出的时间有没有让异常事项更早得到处理。"
  }
 ];
 const $=id=>document.getElementById(id), put=(id,v)=>{$(id).textContent=v},q=$('question');
@@ -362,24 +257,32 @@ async function copyText(txt,success){
 $('close').onclick=()=>$('dialog').close();
 $('cp2').onclick=()=>copyText($('preview').value,'已复制');
 const base='请用吴涛《进化：AI时代HR的价值突围》的下列方法帮我处理一件真实工作，不扮演作者。先给我眼下用得上的成品，尊重我要求的格式、对象、篇幅和权限。事实不够时每次最多问一个会改变行动的问题。新事实推翻判断就改，不编造数字、动机或承诺，不索取敏感信息。下面三类选适用的一类，也可以跳出三类，不要把例子当作我的背景。';
-function promptText(){return [base,...DATA.map(d=>d.line+'。'+d.method+' 书中案例转述供按需导读。'+d.blurb+' 见'+d.ref+'。'),'其他工作问题从谁要拿结果去做什么、哪一步还没发生入手。如果我想给团队复用，补一句下次谁在什么条件下可以自己判断。从动力、能力、精力中判断最先要改善什么，必要时核查数据和产品、流程、系统，或意愿、能力、机制。区分现场推演和书中内容。',"每轮回复（包括首次追问、补充、改判、最终建议）最末另起一行写且只写一条“备注：更多内容，可查阅《进化：AI时代HR的价值突围》第X章（主题）。”每次按本轮决定重选一章，用以下对应的中文章号和主题替换占位，不编页码。主题为导读概括。情况未明选第二章。代拟消息、表格或数字单独成段，备注始终放在可复制正文外。\n第一章衡量价值变化，第二章构建数据驱动型组织，第三章数据交付与对标，第四章从经营决策倒推分析，第五章从使用现场改进产品，第六章流程交接与等待，第七章系统状态与业务事实，第八章变革意愿与阻力，第九章知识传承与能力建设，第十章产品、运营与开发协同。",'我的工作原话',q.value.trim()].join('\n\n')}
+const noteRule="每轮回复（包括首次追问、补充、改判、最终建议）最末另起一行写且只写一条“备注：更多内容，可查阅《进化：AI时代HR的价值突围》第X章（主题）。”每次按本轮决定重选一章，用以下对应的中文章号和主题替换占位，不编页码。主题为导读概括。情况未明选第二章。代拟消息、表格或数字单独成段，备注始终放在可复制正文外。\n第一章衡量价值变化，第二章构建数据驱动型组织，第三章数据交付与对标，第四章从经营决策倒推分析，第五章从使用现场改进产品，第六章流程交接与等待，第七章系统状态与业务事实，第八章变革意愿与阻力，第九章知识传承与能力建设，第十章产品、运营与开发协同。";
+function promptText(){return [base,...DATA.map(d=>d.adv+' · '+d.line+'。'+d.method+' 书中案例转述供按需导读。'+d.blurb+' 见'+d.ref+'。'),'其他工作问题从谁要拿结果去做什么、哪一步还没发生入手。如果我想给团队复用，补一句下次谁在什么条件下可以自己判断。从动力、能力、精力中判断最先要改善什么，必要时核查数据和产品、流程、系统，或意愿、能力、机制。区分现场推演和书中内容。',noteRule,'我的工作原话',q.value.trim()].join('\n\n')}
 $('methodView').onclick=()=>preview(promptText(),'提问预览');
 function makeBtn(parent,render,fn){let b=document.createElement('button');render(b);b.onclick=fn;$(parent).append(b);return b}
-[1,0,2].forEach(i=>{const d=DATA[i];makeBtn('nav',b=>{b.dataset.scene=i;b.innerHTML=d.adv+'<span class="full">'+d.why+'</span><span class="mini">'+d.name+'</span>'},()=>choose(i,true))});
-const carryOver=[
-['把月报口径、取数位置和核对方法放在一起。换一位同事，能否在不追问业务的情况下报出同一个数？','下次排班前，让两家店用同一个师傅代号核对时段。换一个排班人，能提前发现冲突吗？','让业务先约定一条不能失守的交付底线。下次流动上升时，店长能判断何时需要支援吗？'],
-['下次发布新办法时，同步写清第一笔需求由谁发、谁接。没有适用任务时，报表应能区分“还没轮到”和“应做未做”。','把这次裁决写进支援规则。下一位店长能否在放人前知道怎么算分，并在月底核对兑现情况？','把确认人和例外联系人写进待办。下一笔请求能否在没有项目组催促的情况下完成？'],
-['把替补迟到加入每次系统升级的验收。新店长能否只看系统就发现真实缺口？','把周会确认过的取数方式交给下位主持人。换人后，门店还会收到重复填报的要求吗？','写清哪一步开始以系统为准。换班的同事能否分辨哪份是试算，哪份是有效安排？']
-];
-function branch(k){['kept','verify','readingNote'].forEach((id,j)=>put(id,DATA[index].take[k][j]));put('carry',carryOver[index][k]);choice=k;let c=DATA[index].cases[k];[...$('forks').children].forEach((b,j)=>b.setAttribute('aria-pressed',j===k));['fact','judge','outLabel','out','after'].forEach((id,j)=>put(id,c[j+1]));}
+[0,1,2].forEach(i=>{const d=DATA[i];makeBtn('nav',b=>{b.dataset.scene=i;b.innerHTML=d.adv+'<span class="full">'+d.why+'</span><span class="mini">'+d.name+'</span>'},()=>choose(i,true))});
+function branch(k){
+ choice=k;let d=DATA[index],c=d.cases[k];
+ [...$('forks').children].forEach((b,j)=>b.setAttribute('aria-pressed',j===k));
+ ['fact','judge','out','verify'].forEach((id,j)=>put(id,c[j+1]));
+ $('script').open=false;
+}
 function choose(i,update){
- index=i;let d=DATA[i];put("firstNote",d.further);put("answerNote",d.further);[...$('nav').children].forEach((b,j)=>b.setAttribute('aria-pressed',Number(b.dataset.scene)===i));
- ['line','title','first','logic','label','book','blurb','ref','train','answer','bridge','link'].forEach(k=>put(k,d[k]));put('line','门店开业 · 虚构练习');put('opening',d.open);$('forks').replaceChildren();$('check').open=false;
- d.cases.forEach((c,j)=>makeBtn('forks',b=>b.textContent=c[0],()=>branch(j)));branch(i===2?0:1);
+ index=i;let d=DATA[i];
+ [...$('nav').children].forEach((b,j)=>b.setAttribute('aria-pressed',Number(b.dataset.scene)===i));
+ ['title','label','answer'].forEach(k=>put(k,d[k]));
+ put('line','《进化》'+d.ref+' · '+d.line+'（案例转述）');
+ put('opening',d.blurb);put('insight',d.method);put('train','再想一步 · '+d.train);
+ put('link','下一题 · '+DATA[(i+1)%3].adv+' →');
+ let note='备注：更多内容，可查阅《进化：AI时代HR的价值突围》'+d.ref+'（'+d.line+'）。';
+ put('readingNote',note);put('answerNote',note);
+ $('forks').replaceChildren();$('check').open=false;
+ d.cases.forEach((c,j)=>makeBtn('forks',b=>b.textContent=c[0],()=>branch(j)));branch(0);
  if(update){try{history.replaceState(null,'','#'+d.id)}catch{location.hash=d.id}}
 }
-function watchHash(){let i=DATA.findIndex(d=>d.id===location.hash.slice(1));choose(i<0?1:i,false);if(i>=0)$('nav').scrollIntoView({block:'start'})}
-$('quick').onclick=()=>copyText(DATA[index].share,'问法已复制。粘贴到常用 AI，让它先问你。');
+function watchHash(){let i=DATA.findIndex(d=>d.id===location.hash.slice(1));choose(i<0?0:i,false);if(i>=0)$('nav').scrollIntoView({block:'start'})}
+$('quick').onclick=()=>copyText([base,noteRule,DATA[index].adv+' · 书中案例转述（'+DATA[index].ref+'）'+DATA[index].blurb,DATA[index].method,'以下为假设练习。'+DATA[index].title+' 假设条件为“'+DATA[index].cases[choice][0]+'”。'+DATA[index].cases[choice][2]+' 请先问我一个能改变判断的问题，等我回答后，再一起推演下一步和验证方法。'].join('\n\n'),'问法已复制。粘贴到常用 AI，让它先问你。');
 $('link').onclick=()=>{choose((index+1)%3,true);$('nav').scrollIntoView({block:'start'})};
 watchHash();window.addEventListener('hashchange',watchHash);
 $('copy').onclick=()=>copyText($('out').textContent,'已复制示例正文，请按真实情况核对');
