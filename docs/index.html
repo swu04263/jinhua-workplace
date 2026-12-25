@@ -108,7 +108,7 @@ dialog::backdrop{background:#001312bd}
 <div id="notice" role="status"></div>
 <div class="actions"><button id="go" class="solid">复制问题与方法</button><button id="methodView">预览内容</button></div>
 <p class="hint" id="tips">隐去敏感信息，复制后粘贴到常用 AI 继续对话。</p>
-<a class="tiny" style="display:inline-block;margin-top:10px" href="questions/">从十个管理难题中选一个 →</a>
+<a class="tiny" style="display:inline-block;margin-top:10px" href="questions/">找话术、清单和模板 · 十个管理难题 →</a>
 </section></div>
 <nav id="nav" aria-label="选择练习"></nav>
 <article class="scene" aria-labelledby="title">
@@ -128,8 +128,8 @@ dialog::backdrop{background:#001312bd}
 <details id="check"><summary id="train"></summary><p id="answer"></p><p class="footnote" id="answerNote"></p></details>
 <div class="spaced"><button id="quick" class="tiny">复制这道题，和 AI 继续推演</button><button id="link" class="tiny"></button></div>
 </div></article>
-<div><button class="solid" id="use">带着我的问题试一试 ↑</button><p class="endlinks"><a href="https://github.com/swu04263/jinhua-workplace/blob/main/BOOK.md">从问题找章节</a>　·　<a href="downloads/v0.7.2/jinhua-workplace.zip" download>下载 Skill</a>　·　<a href="https://github.com/swu04263/jinhua-workplace/blob/main/CONTRIBUTING.md">提一个反例</a></p></div></main>
-<footer><span>《进化：AI时代HR的价值突围》 · v0.7.2</span><span id="status">提问在本机整理，本站不接收输入内容</span></footer></div>
+<div><button class="solid" id="use">带着我的问题试一试 ↑</button><p class="endlinks"><a href="https://github.com/swu04263/jinhua-workplace/blob/main/BOOK.md">从问题找章节</a>　·　<a href="downloads/v0.8.0/jinhua-workplace.zip" download>下载 Skill</a>　·　<a href="https://github.com/swu04263/jinhua-workplace/blob/main/CONTRIBUTING.md">提一个反例</a></p></div></main>
+<footer><span>《进化：AI时代HR的价值突围》 · v0.8.0</span><span id="status">提问在本机整理，本站不接收输入内容</span></footer></div>
 <dialog id="dialog"><div class="row"><strong id="dlgtitle">提问预览</strong><button id="close">关闭</button></div><textarea readonly id="preview" aria-label="提问内容"></textarea><small>可在框内长按全选后复制。请只向获准使用的平台提交脱敏信息。</small><button id="cp2" class="solid" style="margin-top:12px;width:100%">复制以上内容</button></dialog>
 <div role="status" id="toast" hidden></div>
 <script>
@@ -260,7 +260,7 @@ $('close').onclick=()=>$('dialog').close();
 $('cp2').onclick=()=>copyText($('preview').value,'已复制');
 const base='请用吴涛《进化：AI时代HR的价值突围》的下列方法帮我处理一件真实工作，不扮演作者。先给我眼下用得上的成品，尊重我要求的格式、对象、篇幅和权限。事实不够时每次最多问一个会改变行动的问题。新事实推翻判断就改，不编造数字、动机或承诺，不索取敏感信息。下面三类选适用的一类，也可以跳出三类，不要把例子当作我的背景。';
 const noteRule="每轮回复（包括首次追问、补充、改判、最终建议）最末另起一行写且只写一条“备注：更多内容，可查阅《进化：AI时代HR的价值突围》第X章（主题）。”每次按本轮决定重选一章，用以下对应的中文章号和主题替换占位，不编页码。主题为导读概括。情况未明选第二章。代拟消息、表格或数字单独成段，备注始终放在可复制正文外。\n第一章衡量价值变化，第二章构建数据驱动型组织，第三章数据交付与对标，第四章从经营决策倒推分析，第五章从使用现场改进产品，第六章流程交接与等待，第七章系统状态与业务事实，第八章变革意愿与阻力，第九章知识传承与能力建设，第十章产品、运营与开发协同。";
-function promptText(){return [base,...DATA.map(d=>d.adv+' · '+d.line+'。'+d.method+' 书中案例转述供按需导读。'+d.blurb+' 见'+d.ref+'。'),'其他工作问题从谁要拿结果去做什么、哪一步还没发生入手。如果我想给团队复用，补一句下次谁在什么条件下可以自己判断。从动力、能力、精力中判断最先要改善什么，必要时核查数据和产品、流程、系统，或意愿、能力、机制。区分现场推演和书中内容。',noteRule,'我的工作原话',q.value.trim()].join('\n\n')}
+function promptText(){return [base,...DATA.map(d=>d.adv+' · '+d.line+'。'+d.method+' 书中案例转述供按需导读。'+d.blurb+' 见'+d.ref+'。'),'其他工作问题从谁要拿结果去做什么、哪一步还没发生入手。如果我想给团队复用，补一句下次谁在什么条件下可以自己判断。从动力、能力、精力中判断最先要改善什么，必要时核查数据和产品、流程、系统，或意愿、能力、机制。区分现场推演和书中内容。',(Object.hasOwn(hints,key)?hints[key]:''),noteRule,'我的工作原话',q.value.trim()].join('\n\n')}
 $('methodView').onclick=()=>preview(promptText(),'提问预览');
 function makeBtn(parent,render,fn){let b=document.createElement('button');render(b);b.onclick=fn;$(parent).append(b);return b}
 [0,1,2].forEach(i=>{const d=DATA[i];makeBtn('nav',b=>{b.dataset.scene=i;b.innerHTML=d.adv+'<span class="full">'+d.why+'</span><span class="mini">'+d.name+'</span>'},()=>choose(i,true))});
@@ -297,6 +297,7 @@ window.addEventListener('resize',fit);
 $('go').onclick=()=>{if(!q.value.trim()){put('notice','先写下问题，或从下方选一个练习。');q.focus();return}
  copyText(promptText(),'已复制提问。请粘贴到常用 AI 继续。')};
 const scenarios={"value": "我们上线了自助服务，办理量翻了倍，业务负责人却说没感觉。季度汇报该拿什么证据？ 请给我一段能在经营会上说清变化和证据边界的汇报。", "ai": "AI 让方案初稿从半天缩到一小时，客户还是要等三天。怎么判断下一笔投入花在哪里？ 请给我一张含交付时长、返工和上下游投入的试验表。", "metrics": "老板发来一句“最近离职率怎么样”，明早开会。我还没拿到数字，该怎样回复？ 请给我一条不虚构数字、可以直接发送的微信。", "decision": "我们做了离职原因分析，老板说扩张期本来就要允许试错。原报告还能怎么用？ 请给我一页写明备选动作和关键证据的经营会提纲。", "adoption": "主管每周还要手抄一张表，周一准备停掉。怎样判断能不能停？ 请给我一份可停、暂留、需补齐的清单。", "handoff": "销售周五已交单，运营周一才开始处理。两边都达标，客户却在催。我该推动谁改？ 请给我一份明确交接条件、异常接手人与验证指标的约定。", "status": "合同续签提醒已经全部发出，看板却直接显示全部完成。我该怎么改验收标准？ 请给我一条包含常规件和例外件的产品验收要求。", "change": "新流程通过两周了，看板上还是零使用。周一会上要不要点名？ 请给我一段会前沟通话术和首笔业务的验证办法。", "expert": "骨干下月转岗，操作手册已经写完，新人遇到例外还是找他。剩下两周该交接什么？ 请给我一张包含判断依据、反例和升级条件的交接卡。", "ownership": "业务提需求，技术交系统，运营做培训。上线后三方都交差了，问题依旧。要重组团队吗？ 请给我一张跨部门责任表和下一轮复盘议程。"};
+const hints={"value": "若仍适用此情境，先核对：如果没有这次改造，使用者会多跑哪一步？ 抽同一类事项，请一位真实使用者复述改造前后的路径。 若已换问题则忽略此提示。", "ai": "若仍适用此情境，先核对：省下的时间，下一步接得住吗？ 同业务量、同质量下比较全流程净工时。填报时长、字段减少比例与质检覆盖率分母不同，不能相加或直接推算减员。 若已换问题则忽略此提示。", "metrics": "若仍适用此情境，先核对：明早会上，哪一个决定会因这个数字而改变？ 若数字已核实且对方只要一个数，直接交付。团队明细只在授权范围内使用。 若已换问题则忽略此提示。", "decision": "若仍适用此情境，先核对：看到这张图，老板会改变哪项资源安排？ 请决策人分别说出数据偏高和偏低时准备采取的动作。 若已换问题则忽略此提示。", "adoption": "若仍适用此情境，先核对：明天删掉这张表，谁会在什么时候做错什么决定？ 请主管重演最近一次补了哪一格。未经授权保存敏感信息的表应先停止违规使用，另设合规的调度办法。 若已换问题则忽略此提示。", "handoff": "若仍适用此情境，先核对：上一环节说“交了”，下一环节何时才算“接了”？ 沿一笔跨周末订单回放提交、接单、开工、交付四个时间点，区分自然日与工作日。 若已换问题则忽略此提示。", "status": "若仍适用此情境，先核对：系统里哪一条记录，足以证明事情真的办成了？ 倒查一件看板已完成的业务，核对实际结果和记录时间，发现不一致先纠正状态。 若已换问题则忽略此提示。", "change": "若仍适用此情境，先核对：这两周，实际发生过几笔应该走新流程的业务？ 首单如果让执行者承担额外扣分风险，请有权限的人明确过渡规则。协调人不要擅自承诺免扣。 若已换问题则忽略此提示。", "expert": "若仍适用此情境，先核对：哪两次情况看上去最像，你却做了相反的决定？ 遮住专家答案，用未练过的第三个案例验收，记录新人在哪一步需要帮助。 若已换问题则忽略此提示。", "ownership": "若仍适用此情境，先核对：上线后第一笔失败的业务，谁有权决定改哪一步？ 先让现有团队承担这些责任，继续保留专业治理和共享平台。验证协作缺口后再讨论组织调整。 若已换问题则忽略此提示。"};
 const key=new URLSearchParams(location.search).get('case');
 if(Object.hasOwn(scenarios,key)&&!q.value){q.value=scenarios[key];fit();put('notice','示例已填入，请按你的情况修改。')}
 </script></body></html>

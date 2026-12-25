@@ -2,13 +2,28 @@
 
 [![AI 人人可用，怎样把它变成自身独有的优势？](docs/assets/cover.png)](https://swu04263.github.io/jinhua-workplace/)
 
-**[十个管理难题](https://swu04263.github.io/jinhua-workplace/questions/)　·　[带着自己的问题来](https://swu04263.github.io/jinhua-workplace/#pad)　·　[下载 Skill v0.7.2](https://swu04263.github.io/jinhua-workplace/downloads/v0.7.2/jinhua-workplace.zip)　·　[安装与验证](QUICKSTART.md)　·　[十章导读](BOOK.md)**
+**[十个管理难题](https://swu04263.github.io/jinhua-workplace/questions/)　·　[带着自己的问题来](https://swu04263.github.io/jinhua-workplace/#pad)　·　[下载 Skill v0.8.0](https://swu04263.github.io/jinhua-workplace/downloads/v0.8.0/jinhua-workplace.zip)　·　[安装与验证](QUICKSTART.md)　·　[十章导读](BOOK.md)**
 
 ## AI 人人可用，怎样把它变成自身独有的优势？
 
 **让每一次问题的解决，都成为下一次的组织优势。**
 
 《进化 · 竞争优势》是吴涛基于《进化：AI时代HR的价值突围》为管理者和 HR 设计的 AI Skill。你可以拿到一段能发给同事的话、一个可验证的行动建议，或一条让新人也能独立判断的规则。
+
+## 先带走一份能用的成果
+
+打开即可复制。发给同事可选纯正文，分享方法可附章节和链接。
+
+- [HR 如何证明工作价值？一段经营汇报的写法](https://swu04263.github.io/jinhua-workplace/questions/value.html)　经营会发言
+- [企业 AI 提效怎么衡量？从工时到投入产出](https://swu04263.github.io/jinhua-workplace/questions/ai.html)　AI 投入评估表
+- [老板问离职率怎么回复？从核对口径到人员分析](https://swu04263.github.io/jinhua-workplace/questions/metrics.html)　数字未核实时的微信
+- [经营分析报告怎么写？如何挖掘业务真实需求](https://swu04263.github.io/jinhua-workplace/questions/decision.html)　经营会一页提纲
+- [系统上线后员工还用 Excel 怎么办？旧表停用清单](https://swu04263.github.io/jinhua-workplace/questions/adoption.html)　停表核对清单
+- [跨部门流程怎么优化？找出交接中的等待时间](https://swu04263.github.io/jinhua-workplace/questions/handoff.html)　交接约定草稿
+- [数字化项目怎么验收？核对系统状态和业务结果](https://swu04263.github.io/jinhua-workplace/questions/status.html)　产品验收条款
+- [跨部门协作推不动怎么办？开会后如何跟进执行](https://swu04263.github.io/jinhua-workplace/questions/change.html)　会前沟通话术
+- [核心员工离职怎么交接？专家经验传承卡](https://swu04263.github.io/jinhua-workplace/questions/expert.html)　经验交接卡
+- [企业 AI 项目谁负责？业务、产品、运营与技术如何分工](https://swu04263.github.io/jinhua-workplace/questions/ownership.html)　责任分工与复盘议程
 
 ## 选一个你正在面对的问题
 
@@ -19,23 +34,7 @@
 | **精力优势** | [系统已经发了提醒，HR 还要逐个催吗？](https://swu04263.github.io/jinhua-workplace/#10) | [合同续签助手](examples/10-digital-workflow.md) |
 
 
-<details>
-<summary><strong>还有哪些问题可以问？展开十个管理难题</strong></summary>
 
-| 工作场景 | 选择最像你遇到的那一题 | 可以带走什么 |
-| --- | --- | --- |
-| 管理汇报 | [做了这么多项目，为什么业务感受不到价值？](https://swu04263.github.io/jinhua-workplace/questions/value.html) | 一段能在经营会上说清变化和证据边界的汇报 |
-| AI 提效 | [每个人都省了时间，为什么团队交付没变快？](https://swu04263.github.io/jinhua-workplace/questions/ai.html) | 一张含交付时长、返工和上下游投入的试验表 |
-| HR 数据分析 | [老板问离职率，我该先回哪一句？](https://swu04263.github.io/jinhua-workplace/questions/metrics.html) | 一条不虚构数字、可以直接发送的微信 |
-| 经营分析 | [报告做了两周，为什么老板翻了几页就合上？](https://swu04263.github.io/jinhua-workplace/questions/decision.html) | 一页写明备选动作和关键证据的经营会提纲 |
-| 产品体验 | [新系统已经上线，大家为什么还用 Excel？](https://swu04263.github.io/jinhua-workplace/questions/adoption.html) | 一份可停、暂留、需补齐的清单 |
-| 流程优化 | [各部门都按时办结，客户多等的两天去了哪里？](https://swu04263.github.io/jinhua-workplace/questions/handoff.html) | 一份明确交接条件、异常接手人与验证指标的约定 |
-| 数字化转型 | [系统里显示完成，事情真的办完了吗？](https://swu04263.github.io/jinhua-workplace/questions/status.html) | 一条包含常规件和例外件的产品验收要求 |
-| 变革管理 | [会上都同意，会后没人动，先找谁？](https://swu04263.github.io/jinhua-workplace/questions/change.html) | 一段会前沟通话术和首笔业务的验证办法 |
-| 知识传承 | [专家一走，团队为什么又要从头摸索？](https://swu04263.github.io/jinhua-workplace/questions/expert.html) | 一张包含判断依据、反例和升级条件的交接卡 |
-| 组织设计 | [AI 产品上线后，谁对业务结果负责？](https://swu04263.github.io/jinhua-workplace/questions/ownership.html) | 一张跨部门责任表和下一轮复盘议程 |
-
-</details>
 
 ## 用自己的问题试一次
 

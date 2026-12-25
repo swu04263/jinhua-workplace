@@ -1,5 +1,11 @@
 # 版本记录
 
+## v0.8.0 · 2026-12-25
+
+- [十个管理难题](https://swu04263.github.io/jinhua-workplace/questions/)支持按关键词找场景、核对三种条件、复制工作正文或附出处分享。
+- 安装版同步十份模板与改判条件。延续原有网址、三项优势和章节导读。
+- [独立安装包](https://swu04263.github.io/jinhua-workplace/downloads/v0.8.0/jinhua-workplace.zip) · SHA-256 `fecd3938a7a65ad52955422ddbad8fbcffc110b2b2ca963b8ddad40d6cde4ff5`
+
 ## v0.7.2 · 2026-12-25
 
 - 新增[十个管理难题](https://swu04263.github.io/jinhua-workplace/questions/)，每题可独立分享、改写和复制。保留三个书中案例与九个推演分支。
