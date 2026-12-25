@@ -7,38 +7,113 @@
 <meta property="og:image" content="https://swu04263.github.io/jinhua-workplace/assets/cover.png?v=070">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <style>
-:root{--paper:#f8f6f0;--ink:#153936;--soft:#4f6561;--muted:#586e67;--line:#d6dcd3;--green:#075548;--accent:#a34727;--serif:Songti SC,STSong,"Noto Serif CJK SC",SimSun,serif}
-*{box-sizing:border-box}html{background:var(--paper);color:var(--ink);font:16px/1.76 "PingFang SC","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}body,h1,h2,h3,p,blockquote{margin:0}button,textarea{font:inherit;color:inherit;border:0}button,summary{cursor:pointer;-webkit-tap-highlight-color:transparent}button{background:none;padding:0;line-height:1.5}button:disabled{opacity:.5}button:focus-visible,summary:focus-visible,textarea:focus-visible{outline:2px solid #a24728;outline-offset:3px}button:hover{color:var(--accent)}.wrap{width:min(1080px,90%);margin:auto}header,footer,.row,.spaced,nav{display:flex;align-items:center;justify-content:space-between;gap:12px}header{padding:21px 0 18px;border-bottom:1px solid var(--line)}.brand{font:700 22px/1.4 var(--serif);letter-spacing:.07em}.brand em{color:var(--accent);font-style:normal}.caps,small,.hint,footer{font-size:13px;color:var(--soft)}.caps{color:var(--accent);font-weight:650;letter-spacing:.08em}.hero{display:grid;grid-template-columns:.88fr 1.12fr;align-items:center;gap:6%;margin:38px 0 42px}h1,h2,h3,blockquote{font-family:var(--serif);font-weight:650;line-height:1.43}h1{font-size:clamp(34px,3.7vw,46px);letter-spacing:.02em;margin:9px 0 13px}p{overflow-wrap:anywhere}#intro{color:var(--soft);max-width:26em}#pad{padding:20px 23px;background:white;box-shadow:0 10px 34px #294c3d09;border:1px solid var(--line);border-radius:14px}textarea{resize:vertical;display:block;background:none;width:100%;padding:8px 2px;margin:4px 0 10px;min-height:96px;line-height:1.6}textarea::placeholder{color:#64766f}#pad .row{font-size:14px}#wipe{font-size:13px;color:var(--muted);padding:5px}.solid{background:var(--green);color:white;padding:12px 20px;border-radius:8px;font-weight:600;font-size:15px}.solid:hover{background:#153c35;color:white}#go{width:100%}.hint{margin-top:9px;line-height:1.55}.hint a,#methodView{color:var(--green);text-decoration:underline;font-size:13px}#notice{font-weight:600;color:var(--accent)}#echo{max-height:300px;overflow:auto;white-space:pre-wrap;font-size:15px;overflow-wrap:anywhere}#echo div{padding:10px;background:#eef4ef;margin:10px 0;border-radius:8px}#echo div.me{background:#fbf6ed}.tiny{font-size:13px;color:var(--accent);font-weight:600}.lead{border-top:1px solid var(--line);padding-top:20px}.lead b{font:700 21px var(--serif)}nav{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:17px 0 18px}nav button{padding:15px;text-align:left;border:1px solid #cbd6cd;border-radius:10px;font-weight:600;font-size:16px}nav i{font:italic 22px Georgia;margin-right:9px;color:var(--accent)}nav button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}nav button[aria-pressed=true] i{color:#efbd8f}.mini{display:none}.scene{border-radius:14px;background:#fffdf9;border:1px solid var(--line);padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:start}.no{font:italic 24px Georgia;color:var(--accent);margin-right:12px}h2{white-space:pre-line;font-size:clamp(27px,2.6vw,35px);margin:12px 0}blockquote{border-left:3px solid #b15630;padding-left:15px;margin:12px 0;font-size:20px}#logic,#judge,#after{font-size:15px;color:var(--soft)}#opening{margin-bottom:23px}#forks{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0}#forks button{border:1px solid #cbd6ce;font-size:14px;padding:10px 12px;border-radius:6px}#forks button[aria-pressed=true]{color:var(--green);background:#e2efe6;border:1px solid var(--green);font-weight:bold}#fact{font-weight:650;margin-bottom:10px}.result{padding:17px 19px;background:#e7f0eb;border-radius:9px;margin:17px 0 10px}.result p{margin-top:6px;font-weight:550}#after{line-height:1.65}.read{display:grid;grid-template-columns:1fr 1fr;gap:5%;border-top:1px solid var(--line);padding:26px 0;grid-column:1/-1}.reading{margin-top:25px}.read h3{font-size:22px;margin:7px 0 9px}.read p{font-size:15px;color:var(--soft)}.read small{display:block;margin-top:10px}.read summary{display:inline-block;color:var(--green);font-weight:600;font-size:14px;padding:8px 0;text-decoration:underline}summary::-webkit-details-marker{display:none}.read summary:after{content:"  ＋"}details[open] summary:after{content:"  −"}#use{display:block;margin:3px auto 25px}footer{border-top:1px solid var(--line);padding:16px 0 26px}dialog{border:1px solid var(--line);border-radius:15px;width:min(540px,94%);color:var(--ink);padding:20px}dialog::backdrop{background:#0a2826aa}dialog textarea{background:var(--paper);padding:10px;height:35vh;font-size:16px}#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);border-radius:7px;background:#143936;color:white;padding:10px 15px;font-size:14px;width:max-content;max-width:92%;box-shadow:0 4px 15px #2222}
-@media(max-width:950px){nav .full{display:none}.mini{display:inline}nav button{text-align:center}.hero{gap:4%}.scene{padding:24px;gap:24px}nav{gap:7px}}
-@media(max-width:760px){.wrap{width:min(92%,560px)}header{padding:14px 0}.brand{font-size:20px}header small{font-size:12px}.hero,.scene,.read{display:block}.hero{margin:23px 0 26px}h1{font-size:31px;line-height:1.35;margin:6px 0 10px}h1 br{display:block}#intro{font-size:15px;line-height:1.6;margin-bottom:15px}.hero .caps{font-size:12px}#pad{padding:12px 15px}textarea{min-height:84px;margin:1px 0 6px}.hint{font-size:12px}.lead{padding-top:15px;gap:3px}.lead b{font-size:18px}.lead small{font-size:11px}nav{margin:13px 0;gap:5px}nav button{font-size:14px;padding:12px 0}nav i{font-size:16px;margin-right:4px}.scene{padding:20px 17px}.scene section+section{border-top:1px solid var(--line);margin-top:22px;padding-top:20px}h2{font-size:27px}.no{font-size:19px}#opening{margin-bottom:16px}blockquote{font-size:19px}.read{padding:20px 2px}.read section+section{margin-top:20px}footer{display:block;font-size:12px}footer span{display:block}#forks{gap:6px}#forks button{font-size:14px;padding:10px 9px}.read h3{font-size:20px}}
-@media(max-width:370px){h1{font-size:26px}nav button{font-size:13px}.lead small{font-size:10px}.scene{padding:15px}#forks button{font-size:13px;padding:9px 6px}header small{font-size:11px}}
-a{color:var(--green);text-underline-offset:4px}.endlinks{text-align:center;margin:10px auto 24px;font-size:14px}h1{font-size:clamp(30px,3.35vw,42px)}@media(max-width:760px){h1{font-size:clamp(25px,7.5vw,34px)}.endlinks{font-size:13px}}@media(max-width:370px){.brand{font-size:17px}.lead b{font-size:16px}}.read{padding-bottom:12px}
-.key{color:#9b4628}#again{margin:18px 0 5px;border-left:3px solid #b15630;padding:2px 0 2px 15px;font-size:15px}#again b{display:block;color:#934327}#carry{color:var(--ink)}@media(max-width:420px){.hero{margin-top:17px}h1{line-height:1.28}#intro{line-height:1.5}}
-.wrap{width:min(1200px,92%)}.hero{grid-template-columns:1.38fr 1fr;gap:3%;margin:25px 0 28px;align-items:start}.art img{display:block;width:100%;height:auto;border-radius:6px}.art h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0}.art summary{color:var(--green);font-weight:bold;padding:9px 0 0;font-size:15px}.art p{font-size:15px;margin:6px 0}#pad{align-self:start;padding:22px}#mode{font:700 21px var(--serif)}.footnote,.read p.footnote,.art p.footnote{color:#6c552e;font-size:13px;margin-top:14px;border-top:1px solid var(--line);padding-top:10px}#kept{display:block;margin:6px 0 0}#verify{margin-bottom:13px}nav button{font-size:18px;font-family:var(--serif)}nav .full,nav .mini{font:400 14px/1.55 sans-serif;display:block;margin-top:4px}nav .mini{display:none}.brand em,.caps,.tiny,.no,nav i,#again b{color:#825a24}#again,blockquote{border-left-color:#b58a46}nav button[aria-pressed=true] i{color:#f4d290}.scene{gap:4%;grid-template-columns:1fr 1.05fr}.lead,.read{scroll-margin-top:8px}#pad{scroll-margin-top:12px}
-@media(max-width:950px){nav .full{display:none}nav .mini{display:block}.hero{grid-template-columns:1.1fr 1fr}nav button{font-size:16px}}
-@media(max-width:760px){.wrap{width:min(92%,560px)}.hero{display:block;margin:14px 0 23px}.art summary{font-size:14px}#pad{padding:13px 14px;margin-top:14px}#mode{font-size:18px}nav button{font-size:15px;padding:10px 0}nav i{display:none}nav .mini{font-size:12px}.art img{border-radius:4px}header{gap:4px}#go{padding:11px 5px}.lead{flex-wrap:wrap}.endlinks{line-height:2}header small{font-size:11px}.brand{letter-spacing:0;font-size:18px}}
+:root{color-scheme:dark;--bg:#022120;--ivory:#fff3dd;--gold:#f6ce88;--soft:#b8cbc2;--line:#33514b;--serif:"Songti SC",STSong,"Noto Serif CJK SC",SimSun,serif}
+*{box-sizing:border-box}
+html{background:var(--bg);color:var(--ivory);font:16px/1.75 "PingFang SC","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+body,h1,h2,h3,p,blockquote{margin:0}
+.wrap{width:min(1380px,91%);margin:auto}
+a,button,summary{cursor:pointer;color:inherit;text-decoration:none}
+button,textarea{font:inherit;color:inherit;background:none;border:0;padding:0}
+button{line-height:1.55}
+a:hover,button:hover,summary:hover{color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+p{overflow-wrap:anywhere}
+header,footer,.row,.spaced,.actions,.brand,header small{display:flex;align-items:center;justify-content:space-between;gap:16px}
+header,footer{padding:19px 0;border-bottom:1px solid var(--line)}
+.brand{font:700 19px/1.55 var(--serif);letter-spacing:.04em;gap:10px}
+.brand svg{width:25px;color:var(--gold)}
+small,footer,.tiny,.footnote,.hint,.endlinks,#wipe{color:var(--soft);font-size:14px}
+header small{gap:28px}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;align-items:stretch;gap:4%;margin:clamp(24px,2.5vw,43px) 0}
+.art{align-self:center;min-width:0}
+.art h1{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.art a,.art img{display:block;width:100%;height:auto}
+.art a{cursor:zoom-in}
+.art img{mask-image:linear-gradient(to right,transparent,black 2%,black 98%,transparent),linear-gradient(transparent,black 4%,black 97%,transparent);mask-composite:intersect}
+#pad{display:flex;flex-direction:column;justify-content:center;text-align:center;align-items:stretch;min-width:0;padding:16px clamp(0px,1.5vw,26px);scroll-margin-top:30px}
+#mode{font:700 clamp(24px,2.1vw,34px)/1.5 var(--serif);letter-spacing:.045em;margin:0 0 24px}
+.input{position:relative;background:#103330;border:1px solid #68847a;border-radius:30px;display:flex;align-items:center;gap:12px;padding:15px 20px;box-shadow:0 8px 28px #00121030}
+.input:focus-within{border-color:var(--gold);box-shadow:0 0 0 3px #f6ce8814}
+.input svg{width:21px;flex:none;color:var(--gold)}
+#question{line-height:26px;display:block;resize:none;width:100%;min-width:0;outline:none;height:26px;max-height:130px;overflow:auto;scrollbar-width:thin}
+#question::placeholder{color:#b5c9c1}
+#wipe{font-size:23px;line-height:1;width:26px;flex:none}
+#wipe:hover{color:var(--ivory)}
+#question:placeholder-shown+#wipe{display:none}
+.actions{justify-content:center;gap:22px;margin:22px 0 13px}
+.solid{background:linear-gradient(110deg,#ffe2ac,#efc47f);color:#102c28;border-radius:26px;font-size:16px;line-height:1.5;font-weight:650;padding:11px 24px}
+.solid:hover{color:#071c19;background:#ffe4b4}
+#methodView{font-size:15px;color:var(--ivory);padding:8px}
+#methodView:hover,.tiny,.endlinks a:hover{color:var(--gold)}
+.hint{line-height:1.7;font-size:13px}
+#notice:not(:empty){font-size:14px;margin-top:9px;color:var(--gold)}
+nav{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line);scroll-margin-top:10px}
+nav button{position:relative;text-align:center;padding:22px 10px 24px;font:700 23px/1.55 var(--serif);letter-spacing:.09em}
+nav button+button:before{content:"";position:absolute;left:0;top:24%;height:52%;border-left:1px solid var(--line)}
+nav span{display:block;color:var(--soft);font:400 15px/1.6 "PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:normal;margin-top:6px}
+.mini{display:none}
+nav [aria-pressed=true]{background:linear-gradient(transparent,#f5cf8712);color:var(--gold);box-shadow:inset 0 -2px var(--gold)}
+nav [aria-pressed=true] span{color:var(--ivory)}
+.scene,.read{display:grid;grid-template-columns:1fr 1.05fr;gap:7%;padding:clamp(27px,3vw,55px) 2%}
+.scene>section,.read>section{min-width:0}
+.caps,.result strong,#again b{color:var(--gold);font-size:14px;letter-spacing:.05em}
+h2,h3,blockquote{font-family:var(--serif);font-weight:650;line-height:1.5}
+h2{font-size:clamp(26px,2.35vw,38px);white-space:pre-line;margin:10px 0}
+h3{font-size:22px}
+#opening{margin-bottom:23px}
+blockquote{border-left:2px solid var(--gold);padding-left:16px;margin:13px 0;font-size:19px;line-height:1.8}
+#logic,#judge,#after,#carry,#verify,.read p,#model p{color:var(--soft);font-size:15px}
+#forks{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 20px}
+#forks button{font-size:14px;border-radius:22px;border:1px solid #45655c;padding:8px 15px}
+#forks [aria-pressed=true]{color:var(--gold);border-color:#d4b379;background:#f6ce8810}
+#fact{font-weight:600;margin-bottom:9px}
+.result{background:#103733;border-radius:10px;padding:17px 20px;margin:18px 0 12px}
+.result p,#model p{margin-top:9px}
+#again{margin-top:22px;border-top:1px solid var(--line)}
+#again b,#kept{display:block;margin:13px 0 6px}
+.footnote,.read .footnote,#model .footnote{color:#9fb6ac;font-size:13px;margin-top:13px}
+.lead,#model,footer{border-top:1px solid var(--line);padding:21px 2%;border-bottom:0}
+.read{border-top:1px solid var(--line);padding-bottom:26px}
+.read h3{margin:6px 0 10px}
+.read small{display:block;margin-top:10px}
+summary{color:var(--gold)}
+#model p{max-width:72em}
+#use{display:block;margin:14px auto}
+.endlinks{text-align:center;margin:22px auto 32px}
+footer{font-size:13px;padding-inline:0}
+dialog{color:var(--ivory);background:var(--bg);border:1px solid #61776b;width:min(630px,94%);border-radius:14px;padding:22px}
+dialog::backdrop{background:#001312bd}
+#preview{width:100%;height:40vh;margin:12px 0;background:#103330;padding:14px;border-radius:8px}
+#toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--ivory);color:var(--bg);font-size:15px;border-radius:8px;padding:13px 19px;width:max-content;max-width:92%;box-shadow:0 6px 23px #0017}
+@media(max-width:1050px){
+.wrap{width:94%}.hero{gap:2%}#pad{padding:0}#mode{margin-bottom:14px;font-size:22px}.actions{margin:15px 0 10px}.input{padding:11px 15px;gap:8px}.hint{font-size:12px}.solid{font-size:15px;padding:10px 18px}.scene,.read{gap:5%}nav span{font-size:14px}nav button{font-size:20px}.scene,.read,.lead,#model{padding-inline:1%}}
+@media(max-width:800px){
+.wrap{width:min(92%,600px)}header{padding:13px 0;gap:5px}header small{gap:14px;font-size:12px}.brand{font-size:16px;gap:6px}.brand svg{width:20px}.hero,.scene,.read,footer{display:block}.hero{margin:15px 0 24px}#pad{padding:0 2px;margin-top:22px}#mode{font-size:21px}.input{padding:11px 14px}.actions{gap:14px;margin:14px 0 10px}.solid{padding:10px 19px}nav button{font-size:17px;letter-spacing:0;padding:14px 0}.scene section+section,.read section+section{border-top:1px solid var(--line);margin-top:22px;padding-top:20px}h2{font-size:26px}h3{font-size:20px}blockquote{font-size:18px}#forks button{padding:8px 12px}.spaced{align-items:start;flex-direction:column;gap:5px}footer span{display:block}#forks{gap:6px}}
+@media(max-width:610px){.full{display:none}.mini{display:block;font-size:13px;margin-top:3px}}
+@media(max-width:370px){#question{font-size:16px}.input{padding-inline:10px}.input svg{width:17px}nav button{font-size:15px}.brand{font-size:15px}header small{gap:8px}.hint{font-size:12px}.solid{font-size:14px}.actions{gap:6px}.endlinks{font-size:12px}#forks button{font-size:13px;padding-inline:9px}}
 </style></head><body>
 <div class="wrap">
 <noscript>请开启 JavaScript 体验练习，或直接看<a href="https://github.com/swu04263/jinhua-workplace/blob/main/QUICKSTART.md">纯文字快速使用指南</a>。</noscript>
-<header><div class="brand">进化 <em>·</em> 竞争优势</div><small><a href="https://github.com/swu04263/jinhua-workplace/blob/main/BOOK.md">十章导读</a>　<a href="https://github.com/swu04263/jinhua-workplace">GitHub ↗</a></small></header>
+<header><div class="brand"><svg width="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 3 2 4v15q5-1 10 2 5-3 10-2V4q-5-1-10 2v15"/></svg>进化 · 竞争优势</div><small><a href="https://github.com/swu04263/jinhua-workplace/blob/main/BOOK.md">十章导读</a>　<a href="https://github.com/swu04263/jinhua-workplace">GitHub ↗</a></small></header>
 <main><div class="hero" id="top">
 <section class="art"><h1>AI 人人可用，怎样把它变成自身独有的优势？</h1><a href="assets/cover.png?v=070" aria-label="放大阅读封面"><img src="assets/cover.png?v=070" width="1774" height="887" alt="进化 · 竞争优势。软硬支撑托起数据驱动，形成动力、能力和精力优势。让每一次问题的解决，都成为下一次的组织优势。"></a>
-<details id="model"><summary>同样用 AI，第 101 次调派谁更有把握？</summary>
-<p>一家企业留下了一百条审批记录，另一家还知道谁按时到了、原店是否缺岗、哪种替补有效。下一次开店，后者有机会更早发现人手冲突。</p>
-<p><b>硬支撑</b>　用产品确认到岗，让流程接住例外，让系统记录结果。</p><p><b>软支撑</b>　让店长愿意支援、一线会判断、计分承诺有人兑现。</p><p><b>数据驱动</b>　算法、算力和数据共同支撑 AI。用真实记录交付事实、支持决策、对标差距，检验行动带来的改变。</p>
-<p class="footnote">备注：更多内容，可查阅《进化：AI时代HR的价值突围》第二章（构建数据驱动型组织）。</p></details></section>
-<section id="pad"><div class="row"><label for="question"><strong id="mode">带着自己的问题来</strong></label><button id="wipe">清空输入</button></div>
-
-<textarea id="question" autocomplete="off" maxlength="1600" rows="3" placeholder="写自己的事，不必选题。比如，老板要我明天给个答复，但我只知道……"></textarea>
+</section>
+<section id="pad">
+<label id="mode" for="question">你想解决什么管理难题？</label>
+<div class="input">
+<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7.2"/><path d="m16 16 5 5"/></svg>
+<textarea id="question" aria-describedby="tips notice" autocomplete="off" maxlength="1600" rows="1" placeholder="例如，会上都同意，会后没人动"></textarea>
+<button id="wipe" aria-label="清空输入" title="清空输入">×</button>
+</div>
 <div id="notice" role="status"></div>
-<button id="go" class="solid">复制问题和方法，去常用 AI 里问</button>
-<p class="hint" id="tips">本页只整理提问。请先脱敏，再粘贴到获准使用的 AI。每轮回答末尾附一条章节备注。<button id="methodView">查看将复制的内容</button></p></section></div>
-<div class="spaced lead"><b>从三项优势选一个问题</b><small>门店开业 · 虚构练习</small></div>
+<div class="actions"><button id="go" class="solid">复制问题与方法</button><button id="methodView">预览内容</button></div>
+<p class="hint" id="tips">隐去敏感信息，复制后粘贴到常用 AI 继续对话。</p>
+</section></div>
 <nav id="nav" aria-label="选择练习"></nav>
 <article class="scene">
-<section><div><span class="no" id="num"></span><span class="caps" id="line"></span></div>
+<section><div><span class="caps" id="line"></span></div>
 <h2 id="title"></h2><p id="opening"></p>
-<div class="caps">先说这一句</div><blockquote id="first"></blockquote><p id="logic"></p><p class="footnote" id="firstNote"></p><button id="quick" class="tiny" style="margin-top:14px;text-decoration:underline">复制本题问法，带到自己的 AI 对话</button></section>
+<div class="caps">先说这一句</div><blockquote id="first"></blockquote><p id="logic"></p><p class="footnote" id="firstNote"></p><button id="quick" class="tiny" style="margin-top:14px;text-decoration:underline">复制这道题的问法</button></section>
 <section><h3 id="label"></h3>
 <div id="forks" aria-label="换个条件"></div>
 <div aria-live="polite"><p id="fact"></p><p id="judge"></p>
@@ -47,8 +122,12 @@ a{color:var(--green);text-underline-offset:4px}.endlinks{text-align:center;margi
 </section></article>
 <div class="spaced lead" style="margin:18px 1px 0;flex-wrap:wrap"><p id="bridge" style="font-weight:600"></p><button id="link" class="tiny"></button></div><div class="reading"><div class="read"><section><div class="caps">回到《进化》 · 书中案例转述</div><h3 id="book"></h3><p id="blurb"></p><small id="ref"></small></section>
 <section><div class="caps">换一道题，自己试一次</div><h3 id="train"></h3><details id="check"><summary>对照思路</summary><p id="answer"></p><p class="footnote" id="answerNote"></p></details></section></div>
+<details id="model"><summary>同样用 AI，第 101 次调派谁更有把握？</summary>
+<p>一家企业留下了一百条审批记录，另一家还知道谁按时到了、原店是否缺岗、哪种替补有效。下一次开店，后者有机会更早发现人手冲突。</p>
+<p><b>硬支撑</b>　用产品确认到岗，让流程接住例外，让系统记录结果。</p><p><b>软支撑</b>　让店长愿意支援、一线会判断、计分承诺有人兑现。</p><p><b>数据驱动</b>　算法、算力和数据共同支撑 AI。用真实记录交付事实、支持决策、对标差距，检验行动带来的改变。</p>
+<p class="footnote">备注：更多内容，可查阅《进化：AI时代HR的价值突围》第二章（构建数据驱动型组织）。</p></details>
 <button class="solid" id="use">带着我的问题试一试 ↑</button><p class="endlinks"><a href="https://github.com/swu04263/jinhua-workplace/blob/main/BOOK.md">从问题找章节</a>　·　<a href="downloads/jinhua-workplace.zip?v=070" download>下载 Skill</a>　·　<a href="https://github.com/swu04263/jinhua-workplace/blob/main/CONTRIBUTING.md">提一个反例</a></p></div></main>
-<footer><span>《进化：AI时代HR的价值突围》 · v0.7.0</span><span id="status">示例在本机运行　未接入在线模型</span></footer></div>
+<footer><span>《进化：AI时代HR的价值突围》 · v0.7.0</span><span id="status">提问在本机整理，本站不接收输入内容</span></footer></div>
 <dialog id="dialog"><div class="row"><strong id="dlgtitle">提问预览</strong><button id="close">关闭</button></div><textarea readonly id="preview" aria-label="提问内容"></textarea><small>可在框内长按全选后复制。请只向获准使用的平台提交脱敏信息。</small><button id="cp2" class="solid" style="margin-top:12px;width:100%">复制以上内容</button></dialog>
 <div role="status" id="toast" hidden></div>
 <script>
@@ -103,7 +182,7 @@ const DATA=[
   "hook": "老板问“最近离职率怎么样”，我差点又做了一套没人会用的图。",
   "share": "请用《进化》中从数据交付追到经营决定的思路，陪我处理一次取数。先问我对方原话。听完先给一句能发的回复，说明我会先核实什么。只要例行数字就收住。要作决定，再帮我看哪一项数据会让我改主意。一次只问一件事。\n每轮回复（包括首次追问、补充、改判、最终建议）最末另起一行写且只写一条“备注：更多内容，可查阅《进化：AI时代HR的价值突围》第X章（主题）。”每次按本轮决定重选一章，用以下对应的中文章号和主题替换占位，不编页码。主题为导读概括。情况未明选第二章。代拟消息、表格或数字单独成段，备注始终放在可复制正文外。\n第一章衡量价值变化，第二章构建数据驱动型组织，第三章数据交付与对标，第四章从经营决策倒推分析，第五章从使用现场改进产品，第六章流程交接与等待，第七章系统状态与业务事实，第八章变革意愿与阻力，第九章知识传承与能力建设，第十章产品、运营与开发协同。",
   "bridge": "如果两家店果真撞了班，谁能借出一位师傅？",
-  "link": "再看 07 · 支援名单交齐了 →",
+  "link": "再看支援名单交齐了 →",
   "adv": "能力优势",
   "why": "换一个人，还能做出好判断吗？",
   "focus": "如何把一个数字变成一句能用于决策的话？",
@@ -175,7 +254,7 @@ const DATA=[
   "hook": "会上一致同意，会后第一单没人接。周一你会点名，还是先去找一个人？",
   "share": "请用《进化》中区分变革和过渡的思路，帮我处理一次会后没人行动的事。先问我会上约定了什么。再查有没有实际机会、第一步停在哪儿、谁还背着旧责任。别猜动机。最后给我一句私下能开口的话和一个下次能验证的约定。一次只问一件事。\n每轮回复（包括首次追问、补充、改判、最终建议）最末另起一行写且只写一条“备注：更多内容，可查阅《进化：AI时代HR的价值突围》第X章（主题）。”每次按本轮决定重选一章，用以下对应的中文章号和主题替换占位，不编页码。主题为导读概括。情况未明选第二章。代拟消息、表格或数字单独成段，备注始终放在可复制正文外。\n第一章衡量价值变化，第二章构建数据驱动型组织，第三章数据交付与对标，第四章从经营决策倒推分析，第五章从使用现场改进产品，第六章流程交接与等待，第七章系统状态与业务事实，第八章变革意愿与阻力，第九章知识传承与能力建设，第十章产品、运营与开发协同。",
   "bridge": "店长答应借人，审批也过了，怎么算支援兑现？",
-  "link": "再看 10 · 最后那张表 →",
+  "link": "再看最后那张表 →",
   "adv": "动力优势",
   "why": "如果你不催，谁会主动改善？",
   "focus": "谁为改变付出了额外代价？",
@@ -224,7 +303,7 @@ const DATA=[
     "先对一笔正常单和一笔例外单，核实口径、时点和权限一致。把要保留的版式和可取消的重复填报分开。",
     "请周会主持人确认",
     "下次周会能否用系统导出同版式的表？我们先核对两笔，确认内容一致后，建议停掉一线重复抄录。",
-    "若领导仍要求两套同时报，问题转到 07。要找到有权撤销旧要求的人。"
+    "若领导仍要求两套同时报，先确认谁有权撤销旧要求。"
    ],
    [
     "只做试算",
@@ -247,7 +326,7 @@ const DATA=[
   "hook": "系统上线半年，最能干的主管还留着一张 Excel。明天能停吗？",
   "share": "请用《进化》中从使用现场检验系统价值的思路，帮我判断该不该停一张旧表。先问上次手工补的一格影响什么决定，不要我上传文件。分清重复要求、临时试算和未完成的工作。给出可停、暂留或要补的理由，再用正常和例外各一单检验。一次只问一件事。\n每轮回复（包括首次追问、补充、改判、最终建议）最末另起一行写且只写一条“备注：更多内容，可查阅《进化：AI时代HR的价值突围》第X章（主题）。”每次按本轮决定重选一章，用以下对应的中文章号和主题替换占位，不编页码。主题为导读概括。情况未明选第二章。代拟消息、表格或数字单独成段，备注始终放在可复制正文外。\n第一章衡量价值变化，第二章构建数据驱动型组织，第三章数据交付与对标，第四章从经营决策倒推分析，第五章从使用现场改进产品，第六章流程交接与等待，第七章系统状态与业务事实，第八章变革意愿与阻力，第九章知识传承与能力建设，第十章产品、运营与开发协同。",
   "bridge": "如果报表只统计审批通过的支援人数，开业前该重查什么？",
-  "link": "再看 01 · 老板要的数字 →",
+  "link": "再看老板要的数字 →",
   "adv": "精力优势",
   "why": "省下的时间用在了哪里？",
   "focus": "停掉这张表，谁的工作会变得更难？",
@@ -286,7 +365,7 @@ const base='请用吴涛《进化：AI时代HR的价值突围》的下列方法�
 function promptText(){return [base,...DATA.map(d=>d.line+'。'+d.method+' 书中案例转述供按需导读。'+d.blurb+' 见'+d.ref+'。'),'其他工作问题从谁要拿结果去做什么、哪一步还没发生入手。如果我想给团队复用，补一句下次谁在什么条件下可以自己判断。从动力、能力、精力中判断最先要改善什么，必要时核查数据和产品、流程、系统，或意愿、能力、机制。区分现场推演和书中内容。',"每轮回复（包括首次追问、补充、改判、最终建议）最末另起一行写且只写一条“备注：更多内容，可查阅《进化：AI时代HR的价值突围》第X章（主题）。”每次按本轮决定重选一章，用以下对应的中文章号和主题替换占位，不编页码。主题为导读概括。情况未明选第二章。代拟消息、表格或数字单独成段，备注始终放在可复制正文外。\n第一章衡量价值变化，第二章构建数据驱动型组织，第三章数据交付与对标，第四章从经营决策倒推分析，第五章从使用现场改进产品，第六章流程交接与等待，第七章系统状态与业务事实，第八章变革意愿与阻力，第九章知识传承与能力建设，第十章产品、运营与开发协同。",'我的工作原话',q.value.trim()].join('\n\n')}
 $('methodView').onclick=()=>preview(promptText(),'提问预览');
 function makeBtn(parent,render,fn){let b=document.createElement('button');render(b);b.onclick=fn;$(parent).append(b);return b}
-[1,0,2].forEach(i=>{const d=DATA[i];makeBtn('nav',b=>{b.dataset.scene=i;b.innerHTML='<i>'+d.id+'</i>'+d.adv+'<span class="full">'+d.why+'</span><span class="mini">'+d.name+'</span>'},()=>choose(i,true))});
+[1,0,2].forEach(i=>{const d=DATA[i];makeBtn('nav',b=>{b.dataset.scene=i;b.innerHTML=d.adv+'<span class="full">'+d.why+'</span><span class="mini">'+d.name+'</span>'},()=>choose(i,true))});
 const carryOver=[
 ['把月报口径、取数位置和核对方法放在一起。换一位同事，能否在不追问业务的情况下报出同一个数？','下次排班前，让两家店用同一个师傅代号核对时段。换一个排班人，能提前发现冲突吗？','让业务先约定一条不能失守的交付底线。下次流动上升时，店长能判断何时需要支援吗？'],
 ['下次发布新办法时，同步写清第一笔需求由谁发、谁接。没有适用任务时，报表应能区分“还没轮到”和“应做未做”。','把这次裁决写进支援规则。下一位店长能否在放人前知道怎么算分，并在月底核对兑现情况？','把确认人和例外联系人写进待办。下一笔请求能否在没有项目组催促的情况下完成？'],
@@ -295,7 +374,7 @@ const carryOver=[
 function branch(k){['kept','verify','readingNote'].forEach((id,j)=>put(id,DATA[index].take[k][j]));put('carry',carryOver[index][k]);choice=k;let c=DATA[index].cases[k];[...$('forks').children].forEach((b,j)=>b.setAttribute('aria-pressed',j===k));['fact','judge','outLabel','out','after'].forEach((id,j)=>put(id,c[j+1]));}
 function choose(i,update){
  index=i;let d=DATA[i];put("firstNote",d.further);put("answerNote",d.further);[...$('nav').children].forEach((b,j)=>b.setAttribute('aria-pressed',Number(b.dataset.scene)===i));
- ['line','title','first','logic','label','book','blurb','ref','train','answer','bridge','link'].forEach(k=>put(k,d[k]));put('line',d.adv+' · '+d.line);put('num',d.id);put('opening',d.open);$('forks').replaceChildren();$('check').open=false;
+ ['line','title','first','logic','label','book','blurb','ref','train','answer','bridge','link'].forEach(k=>put(k,d[k]));put('line','门店开业 · 虚构练习');put('opening',d.open);$('forks').replaceChildren();$('check').open=false;
  d.cases.forEach((c,j)=>makeBtn('forks',b=>b.textContent=c[0],()=>branch(j)));branch(i===2?0:1);
  if(update){try{history.replaceState(null,'','#'+d.id)}catch{location.hash=d.id}}
 }
@@ -305,8 +384,11 @@ $('link').onclick=()=>{choose((index+1)%3,true);$('nav').scrollIntoView({block:'
 watchHash();window.addEventListener('hashchange',watchHash);
 $('copy').onclick=()=>copyText($('out').textContent,'已复制示例正文，请按真实情况核对');
 $('use').onclick=()=>{q.focus();$('pad').scrollIntoView({block:'center'})};
-$('wipe').onclick=()=>{q.value='';$('preview').value='';put('notice','');notify('已清空输入')};
-q.oninput=()=>put('notice','');
-$('go').onclick=()=>{if(!q.value.trim()){put('notice','写一句你正在处理的事，或者先试下方的练习。');q.focus();return}
+$('wipe').onclick=()=>{q.value='';fit();q.focus();$('preview').value='';put('notice','');notify('已清空输入')};
+function fit(){q.style.height='26px';q.style.height=Math.min(130,q.scrollHeight)+'px'}
+q.oninput=()=>{fit();put('notice','')};
+q.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing&&!e.shiftKey){e.preventDefault();$('go').click()}};
+window.addEventListener('resize',fit);
+$('go').onclick=()=>{if(!q.value.trim()){put('notice','先写下问题，或从下方选一个练习。');q.focus();return}
  copyText(promptText(),'已复制提问。请粘贴到常用 AI 继续。')};
 </script></body></html>
