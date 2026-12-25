@@ -15,7 +15,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -eu
-          gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GITHUB_REPOSITORY/contents/downloads/jinhua-workplace.zip?ref=$GITHUB_SHA" > jinhua-workplace.zip
+          gh api "repos/$GITHUB_REPOSITORY/contents/downloads/jinhua-workplace.zip?ref=$GITHUB_SHA" --jq .content | base64 --decode > jinhua-workplace.zip
           echo '1ff71896bb3124753949dc23bcd47edd7112b694dbb3e263d815a70f95253e74  jinhua-workplace.zip' | sha256sum -c -
           unzip -t jinhua-workplace.zip
           gh release create v0.9.1 jinhua-workplace.zip --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title 'v0.9.1 · 进化 · 四项独立专业工具' --notes '[打开即用](https://swu04263.github.io/jinhua-workplace/lab/) · 同一个问题，改变一条事实，检验行动是否随之改变。下载下方 jinhua-workplace.zip，解压后将完整技能目录放入项目的 `.agents/skills/`。请用脱敏信息。'
+          gh release view v0.9.1 --repo "$GITHUB_REPOSITORY" --json isDraft,tagName,url,assets --jq '[.isDraft,.tagName,.url,.assets[0].name,.assets[0].digest] | @tsv'
