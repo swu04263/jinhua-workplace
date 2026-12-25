@@ -1,16 +1,26 @@
-# 进化 · 工作现场
+# 进化 · 竞争优势
 
-[![AI 人人可用，怎样把它变成组织独有的优势？ 进入免费练习](docs/assets/cover.png)](https://swu04263.github.io/jinhua-workplace/)
+[![AI 人人可用，怎样把它变成自身独有的优势？ 进入免费练习](docs/assets/cover.png)](https://swu04263.github.io/jinhua-workplace/)
 
-**[现在试一道题](https://swu04263.github.io/jinhua-workplace/#07)　·　[用自己的问题](QUICKSTART.md)　·　[下载 Skill](https://swu04263.github.io/jinhua-workplace/downloads/jinhua-workplace.zip)　·　[从问题找章节](BOOK.md)**
+**[现在试一道题](https://swu04263.github.io/jinhua-workplace/#07)　·　[用自己的问题](https://swu04263.github.io/jinhua-workplace/#pad)　·　[下载 Skill](https://swu04263.github.io/jinhua-workplace/downloads/jinhua-workplace.zip?v=070)　·　[安装与验证](QUICKSTART.md)　·　[从问题找章节](BOOK.md)**
 
-## AI 人人可用，怎样把它变成组织独有的优势？
+## AI 人人可用，怎样把它变成自身独有的优势？
 
-同一份离职数据，AI 可以几秒钟写出两份分析。真正影响开业的，却可能是两张排班表上出现了同一个名字。
+**让每一次问题的解决，都成为下一次的组织优势。**
 
-你发现了这次冲突。下一家店开业时，换一位同事，他也能提前发现吗？
+想象两家企业让同一款 AI 复盘一百笔跨店支援。一家留下了审批记录，另一家还记下人有没有按时到岗、原店是否缺人、哪次替补真的救了场。到了第一百零一笔，哪家店长更有把握承诺开业时间？
 
-**进化 · 工作现场** 是给管理者和 HR 的中文 AI Skill，源自吴涛《进化：AI时代HR的价值突围》。从眼前的一件事开始，留下团队下次能用的判断依据、协作约定和验收标准。
+《进化 · 竞争优势》是吴涛基于《进化：AI时代HR的价值突围》为管理者和 HR 设计的中文 AI Skill。带来一句工作原话，拿走一份能用的成果。每轮末尾还会给出一条相关章节备注，和可转发的正文分开。
+
+## 你的团队最需要先改变什么？
+
+| 从一个困惑开始 | 试一道题 | 留给团队的成果 |
+| --- | --- | --- |
+| **动力优势**　如果我不催，谁会主动改善？ | [07　方案通过了，第一单谁接？](https://swu04263.github.io/jinhua-workplace/#07) | [一份能兑现的协作约定](examples/07-change-management.md) |
+| **能力优势**　换一个人，还能做出好判断吗？ | [01　老板问离职率，先回哪一句？](https://swu04263.github.io/jinhua-workplace/#01) | [一张能识别排班冲突的表](examples/01-data-analysis.md) |
+| **精力优势**　省下的时间用在了哪里？ | [10　系统上线了，旧表能停吗？](https://swu04263.github.io/jinhua-workplace/#10) | [一套停表验收条件](examples/10-digital-workflow.md) |
+
+三个入口来自同一个虚构的开店故事，每题有三种走向。问题可以跨越多个入口，也可以[直接带来自己的事](https://swu04263.github.io/jinhua-workplace/#pad)。
 
 ## 会上全票通过。两周过去，第一单还没人接。
 
@@ -34,15 +44,15 @@
 
 **再往前走一步。** 新店借到了人，老店还能正常营业吗？到了月底，承诺兑现了吗？
 
-## 选一件你也遇到过的事
+## 企业自己的数据，怎样变成自己的优势？
 
-| 工作现场 | 试一试 | 读完整推演 |
-| --- | --- | --- |
-| 老板只问一个离职率，先回哪一句？ | [01　经营数据分析](https://swu04263.github.io/jinhua-workplace/#01) | [回复和经营会表头](examples/01-data-analysis.md) |
-| 方案都通过了，为什么没人动？ | [07　推动组织变革](https://swu04263.github.io/jinhua-workplace/#07) | [一次谈话和首单约定](examples/07-change-management.md) |
-| 系统上线了，最能干的主管还留着一张 Excel。能停吗？ | [10　数字化流程](https://swu04263.github.io/jinhua-workplace/#10) | [产品需求和验收条件](examples/10-digital-workflow.md) |
+算法、算力、数据是 AI 的三驾马车。如果系统把审批当成到岗，更快的模型也无法凭空知道谁缺席了。
 
-三道题来自同一个虚构的开店故事，保留原始选题编号。每题有三种走向，可以单独看。你也可以直接问编制、经营指标、AI 投入、跨部门协同或经验传承。建议先给一条原话，加上你明天要作的决定。
+- **硬支撑**　用产品让接收店方便确认，让流程接住例外，让系统留下调派的实际结果。
+- **软支撑**　让店长愿意借人，让当班人会判断，让有权的人兑现计分承诺。
+- **数据驱动**　交付真实到岗记录，据此决定是否调派替补，再比较同类班次的差异，改进下一次排班。
+
+[沿三项优势读《进化》十章](BOOK.md) · [带着自己的问题试用](QUICKSTART.md)
 
 ## 把这一次的解决办法留给团队
 
@@ -63,6 +73,8 @@
 每轮只问一件足以改变决定的事。需要数据，先看结果会改变哪个选择。
 会后没动静，先查有没有真正轮到谁去做。系统里写着完成，先查现场是否办成。
 最后给我一个明天能用的成果，再告诉我哪一条新事实会推翻你的建议。
+每轮回复（包括首次追问、补充、改判、最终建议）最末另起一行写且只写一条“备注：更多内容，可查阅《进化：AI时代HR的价值突围》第X章（主题）。”每次按本轮决定重选一章，用以下对应的中文章号和主题替换占位，不编页码。主题为导读概括。情况未明选第二章。代拟消息、表格或数字单独成段，备注始终放在可复制正文外。
+第一章衡量价值变化，第二章构建数据驱动型组织，第三章数据交付与对标，第四章从经营决策倒推分析，第五章从使用现场改进产品，第六章流程交接与等待，第七章系统状态与业务事实，第八章变革意愿与阻力，第九章知识传承与能力建设，第十章产品、运营与开发协同。
 ```
 
 **想长期使用。** [安装与验证](QUICKSTART.md)　·　[阅读完整指令](skills/jinhua-workplace/SKILL.md)　·　[拿 24 个新问题试它](evals/README.md)
@@ -79,6 +91,6 @@
 
 一条能让判断改变的反例，可能比一句“有帮助”更有用。欢迎[贡献匿名情境、反例或采用反馈](CONTRIBUTING.md)。公开讨论请勿提交真实人名、原始报表、聊天截图或内部数据。
 
-[正式发布](https://github.com/swu04263/jinhua-workplace/releases/tag/v0.6.0)　·　[版本记录](CHANGELOG.md)　·　[使用许可](LICENSE)　·　[完整方法参考](skills/jinhua-workplace/references/guide.md)
+[正式发布](https://github.com/swu04263/jinhua-workplace/releases/tag/v0.7.0)　·　[版本记录](CHANGELOG.md)　·　[使用许可](LICENSE)　·　[完整方法参考](skills/jinhua-workplace/references/guide.md)
 
 本项目的原创代码采用 MIT，原创指令、案例与说明采用 CC BY 4.0。原著、出版物及第三方作品保留其各自权利。

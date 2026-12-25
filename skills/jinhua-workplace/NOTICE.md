@@ -1,5 +1,5 @@
 # 关于这份指令
 
-《进化 · 工作现场》由吴涛基于《进化：AI时代HR的价值突围》发布。此文件夹内的原创指令、转述与应用练习采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。转载或改编请保留署名、[项目出处](https://github.com/swu04263/jinhua-workplace)、许可链接，并注明改动。原书、出版社素材及第三方作品不在授权范围内。
+《进化 · 竞争优势》由吴涛基于《进化：AI时代HR的价值突围》发布。此文件夹内的原创指令、转述与应用练习采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。转载或改编请保留署名、[项目出处](https://github.com/swu04263/jinhua-workplace)、许可链接，并注明改动。原书、出版社素材及第三方作品不在授权范围内。
 
 使用前请将可识别的信息改成匿名情境。指令文件可放在本地，问题的传输和保存取决于所用 AI 服务。
