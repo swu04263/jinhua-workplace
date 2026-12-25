@@ -1,5 +1,11 @@
 # 版本记录
 
+## v0.9.0 · 2026-12-25
+
+[四项独立产品](https://swu04263.github.io/jinhua-workplace/lab/) · [自愿反馈看板](https://swu04263.github.io/jinhua-workplace/field/) · [总版 ZIP](https://swu04263.github.io/jinhua-workplace/downloads/v0.9.0/jinhua-workplace.zip)
+
+总版 SHA-256 `cbfa8cec64c3d33e00e5eb06594b55d3d5a28e57bf779b64863d4d77a1923719`。十题和原有安装名保持不变。
+
 ## v0.8.0 · 2026-12-25
 
 - [十个管理难题](https://swu04263.github.io/jinhua-workplace/questions/)支持按关键词找场景、核对三种条件、复制工作正文或附出处分享。
