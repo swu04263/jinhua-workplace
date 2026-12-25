@@ -42,7 +42,7 @@
 
 ### 下载文件
 
-1. 从[版本发布页](https://github.com/swu04263/jinhua-workplace/releases/tag/v0.6.0)获取专用包 `jinhua-workplace.zip`。也可从[仓库直接下载同一份文件](https://github.com/swu04263/jinhua-workplace/raw/main/downloads/jinhua-workplace.zip)。
+1. 从[版本发布页](https://github.com/swu04263/jinhua-workplace/releases/tag/v0.6.0)获取专用包 `jinhua-workplace.zip`。也可从[体验站直接下载同一份文件](https://swu04263.github.io/jinhua-workplace/downloads/jinhua-workplace.zip)。
 2. 解压，保留整个 `jinhua-workplace` 文件夹。文件夹里应有 `SKILL.md`、`references/guide.md` 和 `NOTICE.md`。先阅读内容，再按所用工具的指令目录规则安装。若已有同名文件夹，先比较版本，保留自己的改动。
 3. 例如，在 Codex 项目中可将整个文件夹放在项目根目录的 `.agents/skills/` 下。最终路径为 `.agents/skills/jinhua-workplace/SKILL.md`。重新打开项目或开始新对话，通过技能选择器选中它。
 4. 只需要试用时，随时可以从这个测试项目移除该文件夹。无需填写密钥或授权读取企业系统。

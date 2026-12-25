@@ -1,8 +1,8 @@
 # 进化 · 工作现场
 
-[![明天就要拍板，你还漏问了哪一句？进入免费练习](docs/assets/cover.png)](https://swu04263.github.io/jinhua-workplace/)
+[![管理者与 HR 的三道工作难题 · 进入免费练习](docs/assets/cover.png)](https://swu04263.github.io/jinhua-workplace/)
 
-**[现在试一道题](https://swu04263.github.io/jinhua-workplace/#07)　·　[用自己的问题](QUICKSTART.md)　·　[下载 Skill](https://github.com/swu04263/jinhua-workplace/releases/tag/v0.6.0)　·　[从问题找章节](BOOK.md)**
+**[现在试一道题](https://swu04263.github.io/jinhua-workplace/#07)　·　[用自己的问题](QUICKSTART.md)　·　[下载 Skill](https://swu04263.github.io/jinhua-workplace/downloads/jinhua-workplace.zip)　·　[从问题找章节](BOOK.md)**
 
 给管理者和 HR 的中文 AI Skill，源自吴涛《进化：AI时代HR的价值突围》。带来一句工作原话，带走能发的回复、能兑现的约定，或能验收的需求。
 
@@ -63,6 +63,6 @@
 
 一条能让判断改变的反例，可能比一句“有帮助”更有用。欢迎[贡献匿名情境、反例或采用反馈](CONTRIBUTING.md)。公开讨论请勿提交真实人名、原始报表、聊天截图或内部数据。
 
-[版本记录](CHANGELOG.md)　·　[使用许可](LICENSE)　·　[完整方法参考](skills/jinhua-workplace/references/guide.md)
+[正式发布](https://github.com/swu04263/jinhua-workplace/releases/tag/v0.6.0)　·　[版本记录](CHANGELOG.md)　·　[使用许可](LICENSE)　·　[完整方法参考](skills/jinhua-workplace/references/guide.md)
 
 本项目的原创代码采用 MIT，原创指令、案例与说明采用 CC BY 4.0。原著、出版物及第三方作品保留其各自权利。
