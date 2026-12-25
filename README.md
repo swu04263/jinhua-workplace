@@ -12,6 +12,8 @@
 
 ## 先带走一份能用的成果
 
+[十张管理判断卡](https://swu04263.github.io/jinhua-workplace/cards/)　·　[分享文案](SHARE.md)
+
 打开即可复制。发给同事可选纯正文，分享方法可附章节和链接。
 
 - [HR 如何证明工作价值？一段经营汇报的写法](https://swu04263.github.io/jinhua-workplace/questions/value.html)　经营会发言
