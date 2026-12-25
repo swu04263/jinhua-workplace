@@ -1,13 +1,13 @@
 # 带着自己的问题来
 
-[在线体验](https://swu04263.github.io/jinhua-workplace/) · [下载 v0.9.0 安装包](https://swu04263.github.io/jinhua-workplace/downloads/v0.9.0/jinhua-workplace.zip) · [返回首页](README.md)
+[在线体验](https://swu04263.github.io/jinhua-workplace/) · [下载 v0.9.1 安装包](https://swu04263.github.io/jinhua-workplace/downloads/v0.9.1/jinhua-workplace.zip) · [返回首页](README.md)
 
 ## 可直接使用的四个工具
 
-- 人员分析 · [两地离职人数谁多，风险就一定更高吗？](https://swu04263.github.io/jinhua-workplace/lab/people.html)
-- 跨部门协作 · [会上全票通过，第一单为什么没动？](https://swu04263.github.io/jinhua-workplace/lab/team.html)
-- AI 提效 · [每份都省了时间，要再买账号吗？](https://swu04263.github.io/jinhua-workplace/lab/roi.html)
-- HR 产品 · [系统显示已完成，可以签终验了吗？](https://swu04263.github.io/jinhua-workplace/lab/product.html)
+- 人员分析 · [离职率升了，先问这是谁愿意付的代价。](https://swu04263.github.io/jinhua-workplace/lab/people.html)
+- 跨部门协作 · [同一句“支持”，谁有权答应，谁在替这句承诺付代价？](https://swu04263.github.io/jinhua-workplace/lab/team.html)
+- AI 提效 · [把一项本可取消的工作做快，省下的时间该怎么算？](https://swu04263.github.io/jinhua-workplace/lab/roi.html)
+- HR 产品 · [员工把事情办成了，为什么下次还得找同一个人？](https://swu04263.github.io/jinhua-workplace/lab/product.html)
 
 ## 只想解决眼前的事
 
@@ -37,7 +37,7 @@
 
 ### 下载文件
 
-1. [下载完整安装包](https://swu04263.github.io/jinhua-workplace/downloads/v0.9.0/jinhua-workplace.zip)。SHA-256 为 `cbfa8cec64c3d33e00e5eb06594b55d3d5a28e57bf779b64863d4d77a1923719`。
+1. [下载完整安装包](https://swu04263.github.io/jinhua-workplace/downloads/v0.9.1/jinhua-workplace.zip)。SHA-256 为 `1ff71896bb3124753949dc23bcd47edd7112b694dbb3e263d815a70f95253e74`。
 2. 解压，保留整个 `jinhua-workplace` 文件夹。文件夹里应有 `SKILL.md`、`references/guide.md`、`references/questions.md` 和 `NOTICE.md`。先阅读内容，再按所用工具的指令目录规则安装。若已有同名文件夹，先比较版本，保留自己的改动。
 3. 例如，在 Codex 项目中可将整个文件夹放在项目根目录的 `.agents/skills/` 下。最终路径为 `.agents/skills/jinhua-workplace/SKILL.md`。重新打开项目或开始新对话，通过技能选择器选中它。
 4. 只需要试用时，随时可以从这个测试项目移除该文件夹。无需填写密钥或授权读取企业系统。
@@ -65,7 +65,7 @@ npx skills add swu04263/jinhua-workplace --skill jinhua-workplace -a codex
 
 > 备注：更多内容，可查阅《进化：AI时代HR的价值突围》第七章（合同续签助手）。
 
-再补充“系统已正确记录，两个团队都在等对方接手”。重点转向交接时，备注应改到第六章。检查自动触发请另开对话查看平台的调用记录。若看到旧内容，核对当前项目 SKILL.md 的版本为 0.9.0，并检查是否有同名旧副本。[更多试题](evals/README.md)
+再补充“系统已正确记录，两个团队都在等对方接手”。重点转向交接时，备注应改到第六章。检查自动触发请另开对话查看平台的调用记录。若看到旧内容，核对当前项目 SKILL.md 的版本为 0.9.1，并检查是否有同名旧副本。[更多试题](evals/README.md)
 
 ## 读完一章，带着问题回来
 

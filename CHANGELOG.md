@@ -1,5 +1,9 @@
 # 版本记录
 
+## v0.9.1 · 2026-12-25
+
+四项工具增加同题改判。战略取舍、变革代价、流程再设计和沉默需求先于计算。总版 SHA-256 `1ff71896bb3124753949dc23bcd47edd7112b694dbb3e263d815a70f95253e74`。
+
 ## v0.9.0 · 2026-12-25
 
 [四项独立产品](https://swu04263.github.io/jinhua-workplace/lab/) · [自愿反馈看板](https://swu04263.github.io/jinhua-workplace/field/) · [总版 ZIP](https://swu04263.github.io/jinhua-workplace/downloads/v0.9.0/jinhua-workplace.zip)

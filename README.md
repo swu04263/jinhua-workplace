@@ -2,7 +2,7 @@
 
 [![AI 人人可用，怎样把它变成自身独有的优势？](docs/assets/cover.png)](https://swu04263.github.io/jinhua-workplace/)
 
-**[十个管理难题](https://swu04263.github.io/jinhua-workplace/questions/)　·　[带着自己的问题来](https://swu04263.github.io/jinhua-workplace/#pad)　·　[下载 Skill v0.9.0](https://swu04263.github.io/jinhua-workplace/downloads/v0.9.0/jinhua-workplace.zip)　·　[安装与验证](QUICKSTART.md)　·　[十章导读](BOOK.md)**
+**[十个管理难题](https://swu04263.github.io/jinhua-workplace/questions/)　·　[带着自己的问题来](https://swu04263.github.io/jinhua-workplace/#pad)　·　[下载 Skill v0.9.1](https://swu04263.github.io/jinhua-workplace/downloads/v0.9.1/jinhua-workplace.zip)　·　[安装与验证](QUICKSTART.md)　·　[十章导读](BOOK.md)**
 
 ## AI 人人可用，怎样把它变成自身独有的优势？
 
@@ -14,10 +14,10 @@
 
 | 直接使用 | 现在就能验证 | 独立安装 |
 |---|---|---|
-| [人员分析](https://swu04263.github.io/jinhua-workplace/lab/people.html) | 两地离职人数谁多，风险就一定更高吗？ | [仓库](https://github.com/swu04263/people-analytics-skill) · [ZIP](https://github.com/swu04263/people-analytics-skill/raw/main/people-analytics-skill.zip) |
-| [跨部门协作](https://swu04263.github.io/jinhua-workplace/lab/team.html) | 会上全票通过，第一单为什么没动？ | [仓库](https://github.com/swu04263/cross-functional-collaboration-skill) · [ZIP](https://github.com/swu04263/cross-functional-collaboration-skill/raw/main/cross-functional-collaboration-skill.zip) |
-| [AI 提效](https://swu04263.github.io/jinhua-workplace/lab/roi.html) | 每份都省了时间，要再买账号吗？ | [仓库](https://github.com/swu04263/ai-productivity-skill) · [ZIP](https://github.com/swu04263/ai-productivity-skill/raw/main/ai-productivity-skill.zip) |
-| [HR 产品](https://swu04263.github.io/jinhua-workplace/lab/product.html) | 系统显示已完成，可以签终验了吗？ | [仓库](https://github.com/swu04263/hr-product-skill) · [ZIP](https://github.com/swu04263/hr-product-skill/raw/main/hr-product-skill.zip) |
+| [人员分析](https://swu04263.github.io/jinhua-workplace/lab/people.html) | 离职率升了，先问这是谁愿意付的代价。 | [仓库](https://github.com/swu04263/people-analytics-skill) · [ZIP](https://github.com/swu04263/people-analytics-skill/raw/main/people-analytics-skill.zip) |
+| [跨部门协作](https://swu04263.github.io/jinhua-workplace/lab/team.html) | 同一句“支持”，谁有权答应，谁在替这句承诺付代价？ | [仓库](https://github.com/swu04263/cross-functional-collaboration-skill) · [ZIP](https://github.com/swu04263/cross-functional-collaboration-skill/raw/main/cross-functional-collaboration-skill.zip) |
+| [AI 提效](https://swu04263.github.io/jinhua-workplace/lab/roi.html) | 把一项本可取消的工作做快，省下的时间该怎么算？ | [仓库](https://github.com/swu04263/ai-productivity-skill) · [ZIP](https://github.com/swu04263/ai-productivity-skill/raw/main/ai-productivity-skill.zip) |
+| [HR 产品](https://swu04263.github.io/jinhua-workplace/lab/product.html) | 员工把事情办成了，为什么下次还得找同一个人？ | [仓库](https://github.com/swu04263/hr-product-skill) · [ZIP](https://github.com/swu04263/hr-product-skill/raw/main/hr-product-skill.zip) |
 
 总版与独立产品可单独使用。建议先装当前任务需要的一项。
 
