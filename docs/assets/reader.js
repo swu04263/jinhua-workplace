@@ -14,13 +14,18 @@ function show(p,i){
  take.open=false;
  p.querySelector('[role=status]').textContent='';
 }
-function move(p,i){show(p,i);let t=p.querySelector('[aria-pressed=true]');t.focus({preventScroll:true});if(p.getBoundingClientRect().top<0)p.scrollIntoView({block:'start'})}
+function selectTurn(p,i){
+ show(p,i);
+ const hash='#'+p.id+'-r'+(i+1);
+ if(location.hash!==hash){try{history.replaceState(history.state,'',hash)}catch{location.hash=hash}}
+}
+function move(p,i){selectTurn(p,i);let t=p.querySelector('[aria-pressed=true]');t.focus({preventScroll:true});if(p.getBoundingClientRect().top<0)p.scrollIntoView({block:'start'})}
 function choose(n,r=0){
  cases.forEach((a,i)=>{if(n===i)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');panels[i].hidden=i!==n});
  show(panels[n],r)
 }
 panels.forEach((p,i)=>{
- all(p,'.step').forEach((b,k)=>b.onclick=()=>show(p,k));
+ all(p,'.step').forEach((b,k)=>b.onclick=()=>selectTurn(p,k));
  p.querySelector('.copy').onclick=async()=>{
   let el=p.querySelector('.draft'),s=p.querySelector('[role=status]');
   try{await navigator.clipboard.writeText(el.textContent);s.textContent='已复制'}catch{const r=document.createRange();r.selectNodeContents(el);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);s.textContent='已选中，请手动复制'}

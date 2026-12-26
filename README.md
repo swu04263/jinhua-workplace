@@ -2,7 +2,9 @@
 
 **[人力资本分析助手（体验版）](https://swu04263.github.io/jinhua-workplace/people/)** · [安装步骤](https://swu04263.github.io/jinhua-workplace/people/#install) · [关于吴涛与《进化》](https://swu04263.github.io/jinhua-workplace/author/)
 
-请在项目外新聊天中首次主动选择 people analytics skill。下方 v0.9.1 为独立的管理工具包。
+[People Analytics Assistant · English preview](https://swu04263.github.io/jinhua-workplace/en/) · [Download the English ZIP](https://github.com/swu04263/people-analytics-skill/releases/download/v0.10.0-rc.4-en.1/people-analytics-en.zip)
+
+请在项目外新聊天中首次主动选择中文版 `people analytics skill` 或英文版 `people analytics en`。下方 v0.9.1 为独立的管理工具包。
 
 [![AI 人人可用，怎样把它变成自身独有的优势？](docs/assets/cover.png)](https://swu04263.github.io/jinhua-workplace/)
 
