@@ -1,10 +1,14 @@
 # 带着自己的问题来
 
+**[人力资本分析助手（体验版）](https://swu04263.github.io/jinhua-workplace/people/)** · [安装步骤](https://swu04263.github.io/jinhua-workplace/people/#install) · [关于吴涛与《进化》](https://swu04263.github.io/jinhua-workplace/author/)
+
+请在项目外新聊天中首次主动选择 people analytics skill。下方 v0.9.1 为独立的管理工具包。
+
 [在线体验](https://swu04263.github.io/jinhua-workplace/) · [下载 v0.9.1 安装包](https://swu04263.github.io/jinhua-workplace/downloads/v0.9.1/jinhua-workplace.zip) · [返回首页](README.md)
 
 ## 可直接使用的四个工具
 
-- 人员分析 · [离职率升了，先问这是谁愿意付的代价。](https://swu04263.github.io/jinhua-workplace/lab/people.html)
+- 人力资本分析助手 · [离职率升了，先问这是谁愿意付的代价。](https://swu04263.github.io/jinhua-workplace/lab/people.html)
 - 跨部门协作 · [同一句“支持”，谁有权答应，谁在替这句承诺付代价？](https://swu04263.github.io/jinhua-workplace/lab/team.html)
 - AI 提效 · [把一项本可取消的工作做快，省下的时间该怎么算？](https://swu04263.github.io/jinhua-workplace/lab/roi.html)
 - HR 产品 · [员工把事情办成了，为什么下次还得找同一个人？](https://swu04263.github.io/jinhua-workplace/lab/product.html)
