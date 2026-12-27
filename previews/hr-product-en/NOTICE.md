@@ -1,0 +1,1 @@
+Steven Wu (吴涛), adapted from the [HR product project](https://github.com/swu04263/hr-product-skill) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). English adaptation with revised prioritization, practice and recovery tests. Covers original application instructions and templates only. Book and third-party works excluded.

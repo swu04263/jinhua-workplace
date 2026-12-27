@@ -1,0 +1,59 @@
+name: Publish HR and process assistant previews
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/assistants-preview-1.yml']
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.repository == 'swu04263/jinhua-workplace'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Compare source, site, GitHub assets and public downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: v2026.12.27-assistants.1
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/tarball/$GITHUB_SHA" > source.tar.gz
+          mkdir source
+          tar xzf source.tar.gz -C source --strip-components=1
+          cd source
+          base="docs/downloads/$TAG"
+          (cd "$base" && sha256sum -c SHA256SUMS)
+          mkdir verify
+          for zip in "$base"/*.zip; do
+            name=$(basename "$zip" .zip)
+            unzip -q "$zip" -d verify
+            diff -r "previews/$name" "verify/$name"
+          done
+          gh release create "$TAG" "$base"/*.zip "$base/SHA256SUMS" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --latest=false --title 'HR 产品设计与管理流程优化 · HR Product Design and Process Improvement' --notes 'Choose a standalone Chinese or English ZIP. [HR 产品设计](https://swu04263.github.io/jinhua-workplace/hr-product/) · [HR Product Design](https://swu04263.github.io/jinhua-workplace/en/hr-product/) · [流程优化](https://swu04263.github.io/jinhua-workplace/process/) · [Process Improvement](https://swu04263.github.io/jinhua-workplace/en/process/)'
+          mkdir public
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern '*.zip' --dir public
+          (cd public && sha256sum -c "../$base/SHA256SUMS")
+      - name: Verify public website and downloads after Pages deploys
+        run: |
+          set -euo pipefail
+          site=https://swu04263.github.io/jinhua-workplace
+          cd source/docs
+          base="downloads/v2026.12.27-assistants.1"
+          mkdir -p /tmp/site-check
+          for attempt in $(seq 1 22); do
+            if curl -fsSL --max-time 10 "$site/$base/SHA256SUMS?v=$GITHUB_SHA" -o /tmp/site-check/SHA256SUMS && cmp "$base/SHA256SUMS" /tmp/site-check/SHA256SUMS; then break; fi
+            sleep 6
+          done
+          cmp "$base/SHA256SUMS" /tmp/site-check/SHA256SUMS
+          for zip in "$base"/*.zip; do
+            curl -fsSL --retry 3 "$site/$zip?v=$GITHUB_SHA" -o "/tmp/site-check/$(basename "$zip")"
+          done
+          (cd /tmp/site-check && sha256sum -c SHA256SUMS)
+          for path in hr-product process en/hr-product en/process; do
+            curl -fsSL --retry 3 "$site/$path/?v=$GITHUB_SHA" -o /tmp/rendered
+            cmp "$path/index.html" /tmp/rendered
+            echo "Verified $path"
+          done
+          for path in "" en/ lab/ lab/product.html sitemap.xml; do
+            curl -fsSL --retry 3 "$site/$path?v=$GITHUB_SHA" -o /dev/null
+          done

@@ -1,0 +1,74 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HR 产品设计助手 · 吴涛《进化》</title><meta name="description" content="这次该改什么？用三个场景设计需求，检验独立办成、异常恢复与下一版取舍。"><link rel="canonical" href="https://swu04263.github.io/jinhua-workplace/hr-product/"><link rel="alternate" hreflang="en" href="https://swu04263.github.io/jinhua-workplace/en/hr-product/"><link rel="alternate" hreflang="zh-CN" href="https://swu04263.github.io/jinhua-workplace/hr-product/"><style>:root{--ink:#112f2a;--deep:#073c34;--tint:#eaf3ed;--gold:#edc689;--line:#d3dfd8;--muted:#47615c;--book:Georgia,"Songti SC",STSong,serif}
+*{box-sizing:border-box}body{background:#fcfbf6;color:var(--ink);margin:0;font:17px/1.74 system-ui,sans-serif;overflow-wrap:anywhere}
+body.flow{--deep:#173b47;--tint:#e6f0f2;--ink:#143542;--muted:#46606b;--line:#cddbdd}
+main,header,footer,.wide{width:min(1110px,91%);margin:auto}header,footer,.bar,nav,.links,.pick{display:flex;align-items:center;gap:12px 22px;flex-wrap:wrap}header,footer,.bar{justify-content:space-between}header,footer{padding:19px 0;font-size:15px}header b{font: bold 21px var(--book)}a{color:var(--deep);text-underline-offset:5px}a:hover{text-decoration-thickness:2px}button,.btn{font:inherit;font-weight:600;font-size:15px;color:var(--deep);cursor:pointer;border:1px solid var(--deep);padding:10px 17px;border-radius:7px;background:transparent;text-decoration:none;display:inline-block;line-height:1.55}
+button:hover,button[aria-pressed=true],.btn{background:var(--deep);color:white}button:disabled{opacity:.55;cursor:default}button:focus-visible,a:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #c17a2a;outline-offset:4px}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--book);text-wrap:balance}h1{font-size:clamp(34px,4.15vw,59px);line-height:1.2;letter-spacing:-.035em;max-width:15em}h2{font-size:clamp(25px,2.7vw,36px);line-height:1.32}h3{font-size:24px;line-height:1.35;margin-bottom:9px}p{margin:11px 0 15px}
+.hero{background:var(--deep);color:white}.hero div.wide{display:grid;grid-template-columns:1.38fr 1fr;gap:5%;align-items:center;padding:52px 0}.hero p{color:#eef6f1;font-size:18px}.hero aside{padding:12px 0 12px 31px;border-left:1px solid #ffffff4f}.hero aside p{font:22px/1.56 var(--book);margin-bottom:16px}.hero a,.hero .over{color:var(--gold)}.hero button{color:white;border-color:#b1cbc8}.hero button:hover{background:white;color:var(--deep)}
+.over,small{display:block;font-weight:650;letter-spacing:.065em;font-size:14px;color:var(--muted)}.over{margin-bottom:12px}.tabs{padding:19px 0;border-top:1px solid #ffffff38;gap:10px}.tabs button{border-color:transparent;font-size:16px}.tabs button[aria-pressed=true]{background:var(--gold);color:#17372f}.tabs span{margin-right:9px;opacity:.72;font:italic 16px Georgia}
+section{margin:38px 0}.grid{display:grid;grid-template-columns:1fr 1.23fr;gap:5%;align-items:start}.pick{gap:7px;margin:18px 0}.pick button{flex:1;padding:11px 7px}.evidence{color:var(--muted)}.result,.lab{padding:28px 32px;background:var(--tint);border-radius:13px}.result{border-left:4px solid var(--deep);border-radius:0 12px 12px 0}.result p{margin:8px 0 14px}.result .because{font-size:16px;color:var(--muted);border-top:1px solid #bacdc3;padding-top:12px}
+details{border-top:1px solid var(--line);padding:16px 0}summary{cursor:pointer;font-weight:bold}summary::marker{color:#a16026}.lab{margin:28px 0}.lab details{border-color:#bdcec6}.lab label{display:block;font-weight:600;margin:14px 0 6px}textarea{border:1px solid #94afa5;border-radius:6px;font:inherit;color:inherit;padding:12px;width:100%;min-height:94px;display:block;resize:vertical;margin:9px 0 14px}.lab .counter{padding:13px 18px;background:#fffaf0;border-left:3px solid #b97d39}.fine,footer{font-size:15px;color:var(--muted)}.book{border-top:1px solid var(--line);padding-top:24px}.book p,details p{max-width:850px}.links{font-size:15px}.links span{font-weight:bold}#install{background:white;border:1px solid var(--line);padding:27px;border-radius:12px}footer{border-top:1px solid var(--line)}[hidden]{display:none!important}#toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#102f29;color:white;padding:10px 22px;border-radius:10px;text-align:center}#toast:empty{display:none}blockquote{margin:14px 0;border-left:3px solid #b77934;padding-left:18px;font-family:var(--book);font-size:20px}
+@media(max-width:790px){.grid,.hero div.wide{display:block}.hero div.wide{padding:28px 0}.hero aside{padding:16px 0 0;margin-top:16px;border-top:1px solid #ffffff44;border-left:none}.hero aside p{font-size:19px}.hero p{font-size:16px}.bar{gap:8px}.tabs{padding:10px 0;display:grid;grid-template-columns:repeat(3,1fr);gap:5px}.tabs span{display:none}.tabs button{padding:10px 2px;font-size:14px;height:100%}.lab,.result,#install{padding:19px}header{gap:8px;padding:12px 0;font-size:14px}header b{font-size:18px}header nav{gap:12px}.hero h1{max-width:none}section{margin:26px 0}body{font-size:16px}.pick button{font-size:14px}.links{gap:12px}h3{font-size:21px}.over{font-size:13px}.hero .over{margin-bottom:8px}}
+nav.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}.tabs button{width:100%;min-height:44px}.hero aside p{text-wrap:pretty}header>a{text-decoration:none}
+</style></head>
+<body class="product"><header><a href="https://swu04263.github.io/jinhua-workplace/"><b>进化 · 工作现场</b></a><nav><a href="https://swu04263.github.io/jinhua-workplace/process/">管理流程优化助手</a><a href="https://swu04263.github.io/jinhua-workplace/en/hr-product/" aria-label="English">English</a></nav></header>
+<div class="hero"><div class="wide"><div><div class="over">HR 产品设计助手　/　体验版</div><h1>99% 都交了，还要扩容吗？</h1><p id="situation">绩效截止日，主管们说系统太慢。下一版只有一个开发名额。</p><a href="#install">带着自己的问题使用助手 ↓</a></div>
+<aside><div class="over">给负责人的建议</div><p id="answer">先留住这个名额。查主管最早能动手的时间，再把实际提交量和响应时间放在一起看。</p><button data-copy="#answer">复制这段建议</button></aside></div>
+<nav class="wide tabs" aria-label="选择案例"><button aria-pressed="true"><span>01</span>绩效卡顿</button><button aria-pressed="false"><span>02</span>首日开工</button><button aria-pressed="false"><span>03</span>自助证明</button></nav></div>
+<main>
+<section class="grid" id="decision"><div><span class="over">情境推演 · 选一条事实</span><h2>换个条件，还这样做吗？</h2><p id="why" class="evidence"></p><div class="pick"><button></button><button></button></div><p id="fact"></p><a id="pair" hidden href="https://swu04263.github.io/jinhua-workplace/process/#case2">同一位新人，换管理流程优化助手 →</a></div>
+<div class="result" aria-live="polite"><span class="over">交给研发</span><div id="work"><h3 id="title"></h3><p id="action"></p></div><p class="because" id="reason"></p><button data-copy="#work">复制这条需求</button></div></section>
+<section><h3>下次遇到类似的事</h3><p id="rule"></p><p><a href="#method">回到《进化》第5章 →</a></p>
+<details id="showcase"><summary>看看真实对话怎样走到这一步</summary><p class="fine">模拟业务的助手实测原句。上方方案为编辑推演，可自行切换。</p><blockquote>遇到“系统太慢”的投诉，依次检查任务何时可办、操作是否顺畅、结果是否有效。</blockquote><p>从绩效换到餐厅。我认定顾客求助就是界面难懂，助手只补充了服务员知道哪些菜已售罄。等我提出把所有信息都展示出来，它又用酒店其他住客的隐私检验这条规则。</p></details>
+<details><summary>改成我的问题，带去新聊天</summary><label for="prompt">请去掉姓名和内部数据。切换条件会重置此处的示例。</label><textarea rows="5" id="prompt"></textarea><button data-copy="#prompt">复制提问</button></details>
+<details class="lab" id="exercise"><summary>换个行业，我来判断</summary><p class="fine">本页按预设情境展开，不会上传或自动评判你的答案。</p><p id="test"></p><label for="a">你会先做什么？为什么？</label><textarea id="a"></textarea><button id="reveal">补充一个事实</button>
+<div hidden id="second"><p class="counter" id="change"></p><label for="b">坚持还是改判？给同事写一条规则。</label><textarea id="b"></textarea><button id="compare">用反例检验</button></div>
+<div hidden id="last"><p class="counter" id="edge"></p><label for="final">修订后，同事下一次可以照着做什么？</label><textarea id="final"></textarea><button id="take" data-copy="#final">复制我的规则</button></div></details></section>
+<section id="method" class="book"><span class="over">吴涛《进化：AI时代HR的价值突围》· 第5章</span><h2>从一次代办，找到沉默需求</h2><p>第五章的绩效案例里，团队调取日志后发现操作集中在最后一天，调整评估节奏后投诉减少。放到你的现场，先查何时真的能做，再决定分时引导、修权限还是查性能。</p><button id="back">↑ 回到刚才的判断</button></section>
+<section id="install"><h2>带着自己的问题试一次</h2><p>下载 ZIP，保持压缩。在支持技能的 ChatGPT 账号中，打开技能目录，选择「添加技能」并从电脑上传。项目外新聊天点「＋」，首次选择 <b>hr product skill</b>。此后直接追问。</p>
+<div class="links"><a class="btn" href="https://swu04263.github.io/jinhua-workplace/downloads/v2026.12.27-assistants.1/hr-product-skill.zip" download>下载中文体验版 ↓</a><a href="https://chatgpt.com/skills">打开技能目录</a><a href="https://github.com/swu04263/jinhua-workplace/releases/tag/v2026.12.27-assistants.1">GitHub · 0.10.0-rc.1</a></div><p class="fine">上面的互动案例无需安装。实际对话取决于所选模型及可用权限。</p></section>
+</main><footer><a href="https://swu04263.github.io/jinhua-workplace/author/">吴涛与《进化》</a><a href="https://swu04263.github.io/jinhua-workplace/people/">人力资本分析助手</a><a href="https://swu04263.github.io/jinhua-workplace/process/">管理流程优化助手</a></footer><div role="status" id="toast"></div>
+<script>const data=[["绩效卡顿", "99% 都交了，还要扩容吗？", "绩效截止日，主管们说系统太慢。下一版只有一个开发名额。", "先留住这个名额。查主管最早能动手的时间，再把实际提交量和响应时间放在一起看。", "提交率只告诉你最后交了多少，没说谁有机会早点做，也看不出是谁帮忙交的。", "名单只开放两小时", "性能有余量，主管到最后两小时才看得到已批准的名单，很多人请 HR 代办。", "先让主管在获准时就能开始", "名单批准且允许开放后，授权主管可直接进入本人任务。临时中断能续办，反复点击只生效一次。用待批和无权账号反测，按全体应办主管核对按时独立提交与代办。", "若规则要求晚开放，先允许准备不依赖名单的部分，绝不提前泄露名单。", "名单早已开放", "唯一改变的事实是名单整周可用。性能仍有余量，代办仍然普遍。", "撤回提前开放的排期", "先挑一笔代办和一笔独立提交，比较相同权限、设备和操作量下第一次走不下去的地方。若 HR 只是解释字段，试改文案；若同一步反复报错，先修复并验续办。", "早开放仍然要人帮忙，说明仅调整发布时间解决不了问题。", "还原帮忙的人多做的第一步，再定该改信息、权限、时间还是操作。", "午餐高峰，顾客常找服务员帮忙点餐。你会批准简化界面吗？", "服务员用同一界面，但知道哪些菜已经售罄。", "先让顾客选菜时看到可售状态，再看求助有没有减少。酒店前台也知道其他客人的房号，能把服务员知道的一切都展示出来吗？"], ["首日开工", "手续完成了，为什么还接不了单？", "新人 9:00 要接单。8:05 他看到班组信息“已保存”就退出，10:25 才开通权限。", "先查本人确认的时间。确认才会送审，保存只是留下草稿。", "同班新人 8:10 确认，8:20 已能接单。用这个顺利件作参照，别把十分钟当成承诺。", "10:15 本人确认", "直到 10:15 他才点确认，十分钟后就能接单。", "把未办完的事留在眼前", "显示“班组已保存，还没申请接单权限”，给出本人确认按钮。退出可续办，收到回执才显示送达。断网先查原单，不能替他确认。", "两人确认后都用了十分钟。125 分钟的差距在确认前。", "08:10 本人确认", "他其实在 8:10 已确认并送达，开通仍是 10:25。", "让待处理原单找到有权的人", "按开班时间找未生效的申请，区分无人接、待核准、已批未生效，交有权人处理。本人可见进度，不重复提交。用获准测试单验实际可接单。", "差距转到送达之后。改按钮解释不了这 125 分钟。", "先找最后一个已完成动作和第一个还没发生的动作。", "旅客收到“已保存”，到车站却没有座位。你会改哪一屏？", "旅客已经付款，座位也已锁定，只是车票不显示。", "优先找回有效车票。若锁座已过期，仍能沿用这个做法吗？"], ["自助证明", "证明下载了，为什么还找 HR？", "自助证明下载量不断增加，柜台却越来越忙。", "先跟一份证明走到接收方，查下载之后究竟发生了什么。", "收件方认不认可，决定了下载量能不能代表办成。", "不认可格式", "接收方退回电子版，要求特定格式。", "先核准接收标准", "让员工按用途选择受认可的模板，提交前预览。无法在线满足时带原申请转人工，明确交付时点。验收要有接收结果。", "多一个下载按钮不能改变接收标准。", "格式被认可", "同一格式能用，员工只是想确认是否已送达。", "补上可信回执", "区分已生成、已送达、已认可。只展示有依据的状态，未知时给原单查询与超时接手人。", "不能把已发出写成已接收。", "定义对方愿意接手的最小结果。", "展会电子票都已发送，现场仍排长队，先做什么？", "二维码有效，排队的人都在找自己的入口。", "先试分区指路。换成二维码失效时，规则怎么改？"]],hint="下一版本只能做一个改动。请写一条研发需求，含正常、失败和恢复验收。";
+(()=>{
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],en=document.documentElement.lang==='en',draft={},v=i=>data[index][i]
+let index=0,side=0,alarm;
+function text(k,t){$(k).textContent=t}
+function select(i,b){
+ index=i;side=b
+ text('h1',v(1));text('#situation',v(2));text('#answer',v(3));text('#why',v(4))
+ all('.tabs button').forEach((el,k)=>el.setAttribute('aria-pressed',k===i))
+ all('.pick button').forEach((el,k)=>{el.textContent=v(5+5*k);el.setAttribute('aria-pressed',k===b)})
+ const o=5*b
+ text('#fact',v(6+o));text('#title',v(7+o));text('#action',v(8+o));text('#reason',v(9+o));text('#rule',v(15))
+ text('#test',v(16));text('#change',v(17));text('#edge',v(18))
+ $('#showcase').hidden=i!==0
+ $('#pair').hidden=i!==1
+ const ref='#case'+(i+1)+(b?'-b':'')
+ for(const link of [$('#pair'),$('header nav a:last-child')])link.hash=ref
+
+ $('#prompt').value=[v(2),v(6+o),hint].join(' ')
+ const d=draft[i]??(draft[i]={a:'',b:'',final:'',step:0})
+ for(const k of ['a','b','final']){$('#'+k).value=d[k];$('#'+k).oninput=e=>{d[k]=e.target.value;paint()}}
+ function paint(){
+ $('#second').hidden=d.step<1;$('#last').hidden=d.step<2
+ $('#reveal').hidden=d.step>0;$('#compare').hidden=d.step>1
+ $('#reveal').disabled=!d.a.trim();$('#compare').disabled=!d.b.trim();$('#take').disabled=!d.final.trim()
+ }
+ paint()
+ $('#reveal').onclick=()=>{d.step=1;paint();$('#b').focus()}
+ $('#compare').onclick=()=>{d.step=2;paint();$('#final').focus()}
+}
+function load(){const ref=location.hash.slice(1).split('-')[0];if(['case1','case2','case3'].includes(ref)){select(Number(ref.at(-1))-1,location.hash.endsWith('-b')?1:0);window.scrollTo(0,0)}}
+all('.tabs button').forEach((el,i)=>el.onclick=()=>{if(i!==index){$('#exercise').open=false;$('#showcase').open=false;select(i,0)}history.replaceState(null,'','#case'+(i+1)+(side?'-b':''))})
+all('.pick button').forEach((el,i)=>el.onclick=()=>{select(index,i);history.replaceState(null,'','#case'+(index+1)+(i?'-b':''))})
+function notify(t){text('#toast',t);clearTimeout(alarm);alarm=setTimeout(()=>text('#toast',''),2300)}
+all('[data-copy]').forEach(el=>el.onclick=async()=>{
+ const n=$(el.dataset.copy),t=n.value??n.innerText
+ if(!t.trim())return
+ try{await navigator.clipboard.writeText(t);notify(en?'Copied':'已复制')}
+ catch{if(n.select)n.select();else window.getSelection().selectAllChildren(n);notify(en?'Selected. Copy manually.':'已选中，请手动复制')}
+})
+$('#back').onclick=()=>{history.replaceState(null,'','#case'+(index+1)+(side?'-b':''));$('#decision').scrollIntoView();$('.pick [aria-pressed=true]').focus({preventScroll:true})}
+select(0,0);load();window.addEventListener('hashchange',load)
+})()
+</script></body></html>

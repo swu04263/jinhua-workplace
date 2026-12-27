@@ -1,5 +1,12 @@
 # 进化 · 竞争优势
 
+[HR 产品设计助手](https://swu04263.github.io/jinhua-workplace/hr-product/) · [HR Product Design Assistant](https://swu04263.github.io/jinhua-workplace/en/hr-product/)
+
+[管理流程优化助手](https://swu04263.github.io/jinhua-workplace/process/) · [Process Improvement Assistant](https://swu04263.github.io/jinhua-workplace/en/process/)
+
+[双语体验包 / Preview downloads](https://github.com/swu04263/jinhua-workplace/releases/tag/v2026.12.27-assistants.1) · [Source](previews/)
+
+
 **[人力资本分析助手（体验版）](https://swu04263.github.io/jinhua-workplace/people/)** · [安装步骤](https://swu04263.github.io/jinhua-workplace/people/#install) · [关于吴涛与《进化》](https://swu04263.github.io/jinhua-workplace/author/)
 
 [People Analytics Assistant · English preview](https://swu04263.github.io/jinhua-workplace/en/) · [Download the English ZIP](https://swu04263.github.io/jinhua-workplace/downloads/v0.10.0-rc.4-practice.3/people-analytics-en.zip)
