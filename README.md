@@ -2,7 +2,7 @@
 
 **[人力资本分析助手（体验版）](https://swu04263.github.io/jinhua-workplace/people/)** · [安装步骤](https://swu04263.github.io/jinhua-workplace/people/#install) · [关于吴涛与《进化》](https://swu04263.github.io/jinhua-workplace/author/)
 
-[People Analytics Assistant · English preview](https://swu04263.github.io/jinhua-workplace/en/) · [Download the English ZIP](https://github.com/swu04263/people-analytics-skill/releases/download/v0.10.0-rc.4-en.1/people-analytics-en.zip)
+[People Analytics Assistant · English preview](https://swu04263.github.io/jinhua-workplace/en/) · [Download the English ZIP](https://swu04263.github.io/jinhua-workplace/downloads/v0.10.0-rc.4-practice.3/people-analytics-en.zip)
 
 请在项目外新聊天中首次主动选择中文版 `people analytics skill` 或英文版 `people analytics en`。下方 v0.9.1 为独立的管理工具包。
 
@@ -20,7 +20,7 @@
 
 | 直接使用 | 现在就能验证 | 独立安装 |
 |---|---|---|
-| [人力资本分析助手](https://swu04263.github.io/jinhua-workplace/lab/people.html) | 离职率升了，先问这是谁愿意付的代价。 | [仓库](https://github.com/swu04263/people-analytics-skill) · [下载安装包](https://github.com/swu04263/people-analytics-skill/releases/download/v0.10.0-rc.4/people-analytics-skill-v0.10.0-rc.4.zip) |
+| [人力资本分析助手](https://swu04263.github.io/jinhua-workplace/lab/people.html) | 离职率升了，先问这是谁愿意付的代价。 | [仓库](https://github.com/swu04263/people-analytics-skill) · [下载安装包](https://swu04263.github.io/jinhua-workplace/downloads/v0.10.0-rc.4-practice.3/people-analytics-skill.zip) |
 | [跨部门协作](https://swu04263.github.io/jinhua-workplace/lab/team.html) | 同一句“支持”，谁有权答应，谁在替这句承诺付代价？ | [仓库](https://github.com/swu04263/cross-functional-collaboration-skill) · [ZIP](https://github.com/swu04263/cross-functional-collaboration-skill/raw/main/cross-functional-collaboration-skill.zip) |
 | [AI 提效](https://swu04263.github.io/jinhua-workplace/lab/roi.html) | 把一项本可取消的工作做快，省下的时间该怎么算？ | [仓库](https://github.com/swu04263/ai-productivity-skill) · [ZIP](https://github.com/swu04263/ai-productivity-skill/raw/main/ai-productivity-skill.zip) |
 | [HR 产品](https://swu04263.github.io/jinhua-workplace/lab/product.html) | 员工把事情办成了，为什么下次还得找同一个人？ | [仓库](https://github.com/swu04263/hr-product-skill) · [ZIP](https://github.com/swu04263/hr-product-skill/raw/main/hr-product-skill.zip) |
