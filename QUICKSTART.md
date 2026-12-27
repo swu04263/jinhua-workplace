@@ -1,17 +1,17 @@
 # 带着自己的问题来
 
-**[人力资本分析助手（体验版）](https://swu04263.github.io/jinhua-workplace/people/)** · [安装步骤](https://swu04263.github.io/jinhua-workplace/people/#install) · [关于吴涛与《进化》](https://swu04263.github.io/jinhua-workplace/author/)
+[四款助手 · 中英文下载](https://swu04263.github.io/jinhua-workplace/lab/)　·　[Four assistants](https://swu04263.github.io/jinhua-workplace/en/lab/)
 
-请在项目外新聊天中首次主动选择 people analytics skill。下方 v0.9.1 为独立的管理工具包。
+| 要做的决定 | 中文体验 | English | ZIP |
+|---|---|---|---|
+| 如何让下一位同事也能独立判断？ | [进化 · 竞争优势](https://swu04263.github.io/jinhua-workplace/advantage/) | [Evolution · Competitive Advantage](https://swu04263.github.io/jinhua-workplace/en/advantage/) | [中文](https://swu04263.github.io/jinhua-workplace/downloads/v2026.12.27-advantage.1/jinhua-workplace.zip) · [EN](https://swu04263.github.io/jinhua-workplace/downloads/v2026.12.27-advantage.1/jinhua-workplace-en.zip) |
+| 证据能支持哪一个决定？ | [人力资本分析助手](https://swu04263.github.io/jinhua-workplace/people/) | [People Analytics Assistant](https://swu04263.github.io/jinhua-workplace/en/) | [中文](https://swu04263.github.io/jinhua-workplace/downloads/v0.10.0-rc.4-practice.3/people-analytics-skill.zip) · [EN](https://swu04263.github.io/jinhua-workplace/downloads/v0.10.0-rc.4-practice.3/people-analytics-en.zip) |
+| 下一版做什么，怎么验收？ | [HR 产品设计助手](https://swu04263.github.io/jinhua-workplace/hr-product/) | [HR Product Design Assistant](https://swu04263.github.io/jinhua-workplace/en/hr-product/) | [中文](https://swu04263.github.io/jinhua-workplace/downloads/v2026.12.27-assistants.1/hr-product-skill.zip) · [EN](https://swu04263.github.io/jinhua-workplace/downloads/v2026.12.27-assistants.1/hr-product-en.zip) |
+| 明天谁接手，怎样确认交付？ | [管理流程优化助手](https://swu04263.github.io/jinhua-workplace/process/) | [Process Improvement Assistant](https://swu04263.github.io/jinhua-workplace/en/process/) | [中文](https://swu04263.github.io/jinhua-workplace/downloads/v2026.12.27-assistants.1/management-process-improvement.zip) · [EN](https://swu04263.github.io/jinhua-workplace/downloads/v2026.12.27-assistants.1/management-process-en.zip) |
 
-[在线体验](https://swu04263.github.io/jinhua-workplace/) · [下载 v0.9.1 安装包](https://swu04263.github.io/jinhua-workplace/downloads/v0.9.1/jinhua-workplace.zip) · [返回首页](README.md)
+先装当前任务需要的一款即可。下载对应语言的 ZIP，在支持上传的 [ChatGPT Skills](https://chatgpt.com/skills) 中导入，在项目外新聊天中主动选择对应助手。请使用脱敏材料。
 
-## 可直接使用的四个工具
-
-- 人力资本分析助手 · [离职率升了，先问这是谁愿意付的代价。](https://swu04263.github.io/jinhua-workplace/lab/people.html)
-- 跨部门协作 · [同一句“支持”，谁有权答应，谁在替这句承诺付代价？](https://swu04263.github.io/jinhua-workplace/lab/team.html)
-- AI 提效 · [把一项本可取消的工作做快，省下的时间该怎么算？](https://swu04263.github.io/jinhua-workplace/lab/roi.html)
-- HR 产品 · [员工把事情办成了，为什么下次还得找同一个人？](https://swu04263.github.io/jinhua-workplace/lab/product.html)
+Upload one ZIP in the language you need, then select the assistant in a fresh chat outside a project. Use de-identified information.
 
 ## 只想解决眼前的事
 
@@ -32,7 +32,7 @@
 ```text
 请用吴涛《进化》的方法处理我的管理难题。按我需要的形式给出能用的成果。缺少依据时每次只问一个会改变行动的问题。根据新事实改判。
 动力优势看可比差距能否带动改善，能力优势看一线的判断依据和授权，精力优势看人是否能专注于例外。按需使用，问题不限于这三类。区分书中转述和应用推演，勿编造数据或原话。
-每轮回复（包括首次追问、补充、改判、最终建议）最末另起一行写且只写一条“备注：更多内容，可查阅《进化：AI时代HR的价值突围》第X章（主题）。”每次按本轮决定重选一章，用以下对应的中文章号和主题替换占位，不编页码。主题为导读概括。情况未明选第二章。代拟消息、表格或数字单独成段，备注始终放在可复制正文外。
+深入时再给最相关的章节和主题，严格格式或只要成品时省略。
 第一章衡量价值变化，第二章构建数据驱动型组织，第三章数据交付与对标，第四章从经营决策倒推分析，第五章从使用现场改进产品，第六章流程交接与等待，第七章系统状态与业务事实，第八章变革意愿与阻力，第九章知识传承与能力建设，第十章产品、运营与开发协同。
 我遇到〔匿名问题〕，明天需要〔希望得到的结果〕。
 ```
@@ -41,7 +41,7 @@
 
 ### 下载文件
 
-1. [下载完整安装包](https://swu04263.github.io/jinhua-workplace/downloads/v0.9.1/jinhua-workplace.zip)。SHA-256 为 `1ff71896bb3124753949dc23bcd47edd7112b694dbb3e263d815a70f95253e74`。
+1. [下载完整安装包](https://swu04263.github.io/jinhua-workplace/downloads/v2026.12.27-advantage.1/jinhua-workplace.zip)。SHA-256 为 `24f433a40b014fb7cbb91389b91966833859fd596706ee718fa0f8443c69934a`。
 2. 解压，保留整个 `jinhua-workplace` 文件夹。文件夹里应有 `SKILL.md`、`references/guide.md`、`references/questions.md` 和 `NOTICE.md`。先阅读内容，再按所用工具的指令目录规则安装。若已有同名文件夹，先比较版本，保留自己的改动。
 3. 例如，在 Codex 项目中可将整个文件夹放在项目根目录的 `.agents/skills/` 下。最终路径为 `.agents/skills/jinhua-workplace/SKILL.md`。重新打开项目或开始新对话，通过技能选择器选中它。
 4. 只需要试用时，随时可以从这个测试项目移除该文件夹。无需填写密钥或授权读取企业系统。
@@ -59,26 +59,15 @@ npx skills add swu04263/jinhua-workplace --skill jinhua-workplace -a codex
 
 也可将安装命令中的 `-a codex` 换成 `-a claude-code` 或 `-a gemini-cli`。安装后另开会话，查看客户端的技能列表。安装器识别目录、客户端发现技能、模型在这一轮采用方法，是三件可以分别验证的事。若目录搜索暂时没有结果，直接用上方仓库地址安装。
 
+
 ### 怎样确认新版已生效
 
-输入“十个管理难题”，应能从 AI 提效、数据分析、流程优化等问题进入。再新开对话，不点技能，输入“专家下周转岗，手册写完了，新人遇到例外还是找他，怎么交接？”核对是否读取本技能、是否比较相反决定并安排新人独立判断。
+竞争优势中英文版本为 0.10.0-rc.1。英文版选择 `jinhua-workplace-en`，保留同名目录和附件。已有旧版请先保留个人改动。
 
-在新对话中选中技能，输入“试一题”。应出现招聘对标、合规助手、合同续签三个入口。选择动力优势，先试“等待审批”，再补充“两个团队招的岗位不同”。观察建议是否改为先核对可比性。
+试问“续签任务还挂着，要逐个催吗？只给会上两句话。”再补充“已经有有效签署凭证”。应转向核实回写与对账，避免重复签署。
 
-试一句“续签任务卡都发出了，还要逐个催吗？”末行应有一条独立备注，例如
-
-> 备注：更多内容，可查阅《进化：AI时代HR的价值突围》第七章（合同续签助手）。
-
-再补充“系统已正确记录，两个团队都在等对方接手”。重点转向交接时，备注应改到第六章。检查自动触发请另开对话查看平台的调用记录。若看到旧内容，核对当前项目 SKILL.md 的版本为 0.9.1，并检查是否有同名旧副本。[更多试题](evals/README.md)
+Try “Should I chase every incomplete renewal? Give me two sentences.” Then add “We already have a valid signed receipt.” Look for reconciliation instead of a request to sign again.
 
 ## 读完一章，带着问题回来
 
-```text
-我读了《进化》第〔 〕章，想把一个判断用到〔匿名工作情境〕。我本来准备〔 〕。请先问我一个最可能推翻这个做法的问题。等我回答后，给出下一步，最后把经验写成同事下次能独立判断的一句话。
-每轮回复（包括首次追问、补充、改判、最终建议）最末另起一行写且只写一条“备注：更多内容，可查阅《进化：AI时代HR的价值突围》第X章（主题）。”每次按本轮决定重选一章，用以下对应的中文章号和主题替换占位，不编页码。主题为导读概括。情况未明选第二章。代拟消息、表格或数字单独成段，备注始终放在可复制正文外。
-第一章衡量价值变化，第二章构建数据驱动型组织，第三章数据交付与对标，第四章从经营决策倒推分析，第五章从使用现场改进产品，第六章流程交接与等待，第七章系统状态与业务事实，第八章变革意愿与阻力，第九章知识传承与能力建设，第十章产品、运营与开发协同。
-```
-
-[按问题找章节](BOOK.md)　·　[给出反例](CONTRIBUTING.md)
-
-页面只在本地拼接文本，不代发。指令放在本地并不意味着模型也在本地运行。按单位规定和 AI 服务的数据政策使用。具体的人事、权益、豁免和授权行为须由有权限的人复核。
+我在读《进化》第____章。遇到____，我打算____。请帮我找一条会改变决定的事实。再换一道新题等我先答，最后帮我把规则改到同事也能使用。

@@ -1,0 +1,56 @@
+name: Publish Competitive Advantage and verify all eight downloads
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/advantage-preview-1.yml']
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.repository == 'swu04263/jinhua-workplace'
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    steps:
+      - name: Compare source, site, GitHub assets and public downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: v2026.12.27-advantage.1
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/tarball/$GITHUB_SHA" > source.tar.gz
+          mkdir source
+          tar xzf source.tar.gz -C source --strip-components=1
+          cd source
+          base="docs/downloads/$TAG"
+          (cd "$base" && sha256sum -c SHA256SUMS)
+          mkdir verify
+          for zip in "$base"/*.zip; do
+            name=$(basename "$zip" .zip)
+            unzip -q "$zip" -d verify
+            diff -r "skills/$name" "verify/$name"
+          done
+          gh release create "$TAG" "$base"/*.zip "$base/SHA256SUMS" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --latest=false --title '进化 · 竞争优势 | Evolution · Competitive Advantage' --notes 'Choose a standalone ZIP. [中文体验](https://swu04263.github.io/jinhua-workplace/advantage/) · [English](https://swu04263.github.io/jinhua-workplace/en/advantage/) · [四款助手](https://swu04263.github.io/jinhua-workplace/lab/) · [All four assistants](https://swu04263.github.io/jinhua-workplace/en/lab/)'
+          mkdir public
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern '*.zip' --dir public
+          (cd public && sha256sum -c "../$base/SHA256SUMS")
+      - name: Verify public website and downloads after Pages deploys
+        run: |
+          set -euo pipefail
+          site=https://swu04263.github.io/jinhua-workplace
+          cd source/docs
+          base="downloads/v2026.12.27-advantage.1"
+          mkdir -p /tmp/site-check
+          for attempt in $(seq 1 22); do
+            if curl -fsSL --max-time 10 "$site/$base/SHA256SUMS?v=$GITHUB_SHA" -o /tmp/site-check/SHA256SUMS && cmp "$base/SHA256SUMS" /tmp/site-check/SHA256SUMS; then break; fi
+            sleep 6
+          done
+          cmp "$base/SHA256SUMS" /tmp/site-check/SHA256SUMS
+          for path in $(find . -name '*.html' | sed 's#^./##') sitemap.xml downloads/v2026.12.27-advantage.1/jinhua-workplace.zip downloads/v0.10.0-rc.4-practice.3/people-analytics-skill.zip downloads/v2026.12.27-assistants.1/hr-product-skill.zip downloads/v2026.12.27-assistants.1/management-process-improvement.zip downloads/v2026.12.27-advantage.1/jinhua-workplace-en.zip downloads/v0.10.0-rc.4-practice.3/people-analytics-en.zip downloads/v2026.12.27-assistants.1/hr-product-en.zip downloads/v2026.12.27-assistants.1/management-process-en.zip downloads/jinhua-workplace.zip downloads/jinhua-workplace-en.zip; do
+            route="${path%index.html}"
+            for attempt in 1 2 3 4; do
+              if curl -fsSL --max-time 15 "$site/$route?v=$GITHUB_SHA-$attempt" -o /tmp/response && cmp "$path" /tmp/response; then break; fi
+              sleep 3
+            done
+            cmp "$path" /tmp/response
+            echo "Verified $path"
+          done

@@ -1,38 +1,27 @@
-# 进化 · 竞争优势
+# 进化 · 竞争优势　/　Evolution · Competitive Advantage
 
-[HR 产品设计助手](https://swu04263.github.io/jinhua-workplace/hr-product/) · [HR Product Design Assistant](https://swu04263.github.io/jinhua-workplace/en/hr-product/)
+[四款助手 · 中英文下载](https://swu04263.github.io/jinhua-workplace/lab/)　·　[Four assistants](https://swu04263.github.io/jinhua-workplace/en/lab/)
 
-[管理流程优化助手](https://swu04263.github.io/jinhua-workplace/process/) · [Process Improvement Assistant](https://swu04263.github.io/jinhua-workplace/en/process/)
+| 要做的决定 | 中文体验 | English | ZIP |
+|---|---|---|---|
+| 如何让下一位同事也能独立判断？ | [进化 · 竞争优势](https://swu04263.github.io/jinhua-workplace/advantage/) | [Evolution · Competitive Advantage](https://swu04263.github.io/jinhua-workplace/en/advantage/) | [中文](https://swu04263.github.io/jinhua-workplace/downloads/v2026.12.27-advantage.1/jinhua-workplace.zip) · [EN](https://swu04263.github.io/jinhua-workplace/downloads/v2026.12.27-advantage.1/jinhua-workplace-en.zip) |
+| 证据能支持哪一个决定？ | [人力资本分析助手](https://swu04263.github.io/jinhua-workplace/people/) | [People Analytics Assistant](https://swu04263.github.io/jinhua-workplace/en/) | [中文](https://swu04263.github.io/jinhua-workplace/downloads/v0.10.0-rc.4-practice.3/people-analytics-skill.zip) · [EN](https://swu04263.github.io/jinhua-workplace/downloads/v0.10.0-rc.4-practice.3/people-analytics-en.zip) |
+| 下一版做什么，怎么验收？ | [HR 产品设计助手](https://swu04263.github.io/jinhua-workplace/hr-product/) | [HR Product Design Assistant](https://swu04263.github.io/jinhua-workplace/en/hr-product/) | [中文](https://swu04263.github.io/jinhua-workplace/downloads/v2026.12.27-assistants.1/hr-product-skill.zip) · [EN](https://swu04263.github.io/jinhua-workplace/downloads/v2026.12.27-assistants.1/hr-product-en.zip) |
+| 明天谁接手，怎样确认交付？ | [管理流程优化助手](https://swu04263.github.io/jinhua-workplace/process/) | [Process Improvement Assistant](https://swu04263.github.io/jinhua-workplace/en/process/) | [中文](https://swu04263.github.io/jinhua-workplace/downloads/v2026.12.27-assistants.1/management-process-improvement.zip) · [EN](https://swu04263.github.io/jinhua-workplace/downloads/v2026.12.27-assistants.1/management-process-en.zip) |
 
-[双语体验包 / Preview downloads](https://github.com/swu04263/jinhua-workplace/releases/tag/v2026.12.27-assistants.1) · [Source](previews/)
+先装当前任务需要的一款即可。下载对应语言的 ZIP，在支持上传的 [ChatGPT Skills](https://chatgpt.com/skills) 中导入，在项目外新聊天中主动选择对应助手。请使用脱敏材料。
 
-
-**[人力资本分析助手（体验版）](https://swu04263.github.io/jinhua-workplace/people/)** · [安装步骤](https://swu04263.github.io/jinhua-workplace/people/#install) · [关于吴涛与《进化》](https://swu04263.github.io/jinhua-workplace/author/)
-
-[People Analytics Assistant · English preview](https://swu04263.github.io/jinhua-workplace/en/) · [Download the English ZIP](https://swu04263.github.io/jinhua-workplace/downloads/v0.10.0-rc.4-practice.3/people-analytics-en.zip)
-
-请在项目外新聊天中首次主动选择中文版 `people analytics skill` 或英文版 `people analytics en`。下方 v0.9.1 为独立的管理工具包。
+Upload one ZIP in the language you need, then select the assistant in a fresh chat outside a project. Use de-identified information.
 
 [![AI 人人可用，怎样把它变成自身独有的优势？](docs/assets/cover.png)](https://swu04263.github.io/jinhua-workplace/)
 
-**[十个管理难题](https://swu04263.github.io/jinhua-workplace/questions/)　·　[带着自己的问题来](https://swu04263.github.io/jinhua-workplace/#pad)　·　[下载管理工具包 v0.9.1](https://swu04263.github.io/jinhua-workplace/downloads/v0.9.1/jinhua-workplace.zip)　·　[安装与验证](QUICKSTART.md)　·　[十章导读](BOOK.md)**
+**[十个管理难题](https://swu04263.github.io/jinhua-workplace/questions/)　·　[带着自己的问题来](https://swu04263.github.io/jinhua-workplace/#pad)　·　[下载竞争优势 · 中文 ZIP](https://swu04263.github.io/jinhua-workplace/downloads/v2026.12.27-advantage.1/jinhua-workplace.zip)　·　[安装与验证](QUICKSTART.md)　·　[十章导读](BOOK.md)**
 
 ## AI 人人可用，怎样把它变成自身独有的优势？
 
 **让每一次问题的解决，都成为下一次的组织优势。**
 
 《进化 · 竞争优势》是吴涛基于《进化：AI时代HR的价值突围》为管理者和 HR 设计的 AI Skill。你可以拿到一段能发给同事的话、一个可验证的行动建议，或一条让新人也能独立判断的规则。
-
-## [四个独立专业工具](https://swu04263.github.io/jinhua-workplace/lab/)
-
-| 直接使用 | 现在就能验证 | 独立安装 |
-|---|---|---|
-| [人力资本分析助手](https://swu04263.github.io/jinhua-workplace/lab/people.html) | 离职率升了，先问这是谁愿意付的代价。 | [仓库](https://github.com/swu04263/people-analytics-skill) · [下载安装包](https://swu04263.github.io/jinhua-workplace/downloads/v0.10.0-rc.4-practice.3/people-analytics-skill.zip) |
-| [跨部门协作](https://swu04263.github.io/jinhua-workplace/lab/team.html) | 同一句“支持”，谁有权答应，谁在替这句承诺付代价？ | [仓库](https://github.com/swu04263/cross-functional-collaboration-skill) · [ZIP](https://github.com/swu04263/cross-functional-collaboration-skill/raw/main/cross-functional-collaboration-skill.zip) |
-| [AI 提效](https://swu04263.github.io/jinhua-workplace/lab/roi.html) | 把一项本可取消的工作做快，省下的时间该怎么算？ | [仓库](https://github.com/swu04263/ai-productivity-skill) · [ZIP](https://github.com/swu04263/ai-productivity-skill/raw/main/ai-productivity-skill.zip) |
-| [HR 产品](https://swu04263.github.io/jinhua-workplace/lab/product.html) | 员工把事情办成了，为什么下次还得找同一个人？ | [仓库](https://github.com/swu04263/hr-product-skill) · [ZIP](https://github.com/swu04263/hr-product-skill/raw/main/hr-product-skill.zip) |
-
-总版与独立产品可单独使用。建议先装当前任务需要的一项。
 
 ## 先带走一份能用的成果
 
@@ -66,7 +55,7 @@
 
 1. 在[提问区](https://swu04263.github.io/jinhua-workplace/#pad)输入脱敏后的工作原话。例如“领导要把招聘周期统一压到 30 天。明天开会，我该先拿出什么证据？”
 2. 点“预览内容”核对，再点“复制问题与方法”，粘贴到获准使用的 AI。网页只在本机整理文字。
-3. 补充一句“两个团队招的岗位不同”。看建议是否随事实调整。每轮末尾应有一条章节备注，转发时只复制正文。
+3. 补充一句“两个团队招的岗位不同”。看建议是否随事实调整。需要时再追问判断依据，或请助手换一道题，等你先答。
 
 想长期使用，可[安装到项目中](QUICKSTART.md)。已安装旧版时请保留个人改动，完整更新目录，再开新对话。
 
