@@ -116,3 +116,43 @@ figure{padding:12% 9% 30%}figure blockquote{font-size:clamp(21px,2.15vw,30px)}
 
 @media(max-width:810px){.mast .wrap,.mast nav{flex-wrap:wrap}.mast nav{gap:10px 14px}}
 @media(max-width:480px){.mast nav{width:100%;justify-content:space-between;gap:6px;font-size:13px}.mast .install{padding:4px 6px}}
+
+:root{--ink:#202020;--dark:#202020;--jade:#b8400c;--gold:#b8400c;--accent:#b8400c;--paper:#faf9f6;--dim:#62615e;--line:#e1ded9;--serif:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;color-scheme:light}
+html body{font-family:var(--serif);-webkit-font-smoothing:antialiased}
+.wrap{width:min(1160px,88%)}
+body .mast,body footer{color:var(--ink);background:var(--paper)}
+.mast .wrap{min-height:86px;border:none;padding-block:14px}
+.mast .wrap .brand{display:flex;flex-shrink:0;align-items:center;gap:11px;text-decoration:none}
+.mast .wrap .brand b{color:#f46016;font:900 31px/1.1 "Songti SC",STSong,"Noto Serif CJK SC",SimSun,serif;letter-spacing:-.035em}
+.mast .wrap .brand span{display:inline-block;font:700 13px/1.1 Arial,sans-serif;letter-spacing:.185em;padding-top:4px;color:var(--ink)}
+html[lang=en] .mast .wrap .brand b{font:800 26px/1 Arial,sans-serif;letter-spacing:.085em}
+.mast .wrap nav{font-size:14px;color:var(--muted,#353535);align-items:center}
+.mast .wrap nav a{display:inline-flex;align-items:center;min-height:44px}
+.mast .wrap nav [aria-current]{color:#b8400c}
+.mast .wrap nav .install,.writer .primary{color:white;background:#b8400c;border:none;border-radius:32px;padding:10px 20px;font-weight:600}
+.mast .wrap nav .install:hover,.writer .primary:hover{background:#992f06;text-decoration:none}
+.writer .intro{padding-top:clamp(44px,5vw,84px);padding-bottom:clamp(60px,7.7vw,115px)}
+.writer .bio h1,.writer .book h2,.writer h3,.writer h2{letter-spacing:-.03em;font-weight:700}
+.writer .bio p,.writer .book p,.writer .end p{color:#434343}
+.writer .bio p a{text-decoration-color:#d9ac93}
+.writer figure{background:white;color:#202020;box-shadow:0 6px 28px #20151106;border:1px solid #e9e6e1;border-radius:24px}
+.writer figure blockquote{font-family:var(--serif);font-weight:600;letter-spacing:-.016em}
+.writer figure .wave{color:#f46016;opacity:.85;height:30%}
+.writer .book h2{color:#b8400c}
+.writer .book h2 span{color:#333;font-size:22px}
+.writer .book summary{color:#292929;line-height:1.65}
+.writer .book summary:after{color:#b8400c}
+body footer .wrap{border-top:1px solid var(--line);color:#63625f}
+@media(max-width:920px){.wrap{width:91%}.mast .wrap{min-height:72px}.writer .intro{padding-block:34px 55px}}
+@media(max-width:630px){
+ .mast .wrap{min-height:66px;gap:8px;padding:10px 0}
+ .mast .wrap nav{gap:4px 12px;font-size:13px;justify-content:space-between;width:100%;flex-wrap:wrap}
+ .mast .wrap .brand{gap:8px}
+ .mast .wrap .brand b{font-size:23px}
+ .mast .wrap .brand span{font-size:10px;letter-spacing:.12em}
+ html[lang=en] .mast .wrap .brand b{font-size:19px;letter-spacing:.07em}
+ .mast .wrap nav .install{min-height:40px;padding:7px 12px}
+ .writer .intro{padding-top:26px}.writer figure{border-radius:18px}
+ .writer .bio h1{font-size:clamp(38px,10.5vw,48px)}
+}
+@media(max-width:375px){.mast .wrap nav{gap:5px;font-size:12px}.mast .wrap nav .install{padding:6px 9px}}
