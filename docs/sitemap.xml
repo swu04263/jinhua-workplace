@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://swu04263.github.io/jinhua-workplace/</loc></url>
+<url><loc>https://swu04263.github.io/jinhua-workplace/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://swu04263.github.io/jinhua-workplace/questions/</loc></url>
 <url><loc>https://swu04263.github.io/jinhua-workplace/questions/value.html</loc></url>
 <url><loc>https://swu04263.github.io/jinhua-workplace/questions/ai.html</loc></url>
@@ -15,8 +15,8 @@
 <url><loc>https://swu04263.github.io/jinhua-workplace/cards/</loc></url>
 <url><loc>https://swu04263.github.io/jinhua-workplace/lab/people.html</loc></url>
 <url><loc>https://swu04263.github.io/jinhua-workplace/lab/</loc></url>
-<url><loc>https://swu04263.github.io/jinhua-workplace/author/</loc></url>
-<url><loc>https://swu04263.github.io/jinhua-workplace/en/author/</loc></url>
+<url><loc>https://swu04263.github.io/jinhua-workplace/author/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://swu04263.github.io/jinhua-workplace/en/author/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://swu04263.github.io/jinhua-workplace/en/</loc></url>
 <url><loc>https://swu04263.github.io/jinhua-workplace/people/</loc></url>
 <url><loc>https://swu04263.github.io/jinhua-workplace/hr-product/</loc></url>
@@ -26,5 +26,5 @@
 <url><loc>https://swu04263.github.io/jinhua-workplace/advantage/</loc></url>
 <url><loc>https://swu04263.github.io/jinhua-workplace/en/advantage/</loc></url>
 <url><loc>https://swu04263.github.io/jinhua-workplace/en/lab/</loc></url>
-<url><loc>https://swu04263.github.io/jinhua-workplace/en/home/</loc></url>
+<url><loc>https://swu04263.github.io/jinhua-workplace/en/home/</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>
