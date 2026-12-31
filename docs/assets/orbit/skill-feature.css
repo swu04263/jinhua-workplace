@@ -1,0 +1,25 @@
+/* Download sheet: the actual original chat box stays visible beside the downloads. */
+#skills{width:min(1200px,96vw);max-width:100%;max-height:94dvh}
+#skills .skill-body{padding:18px 22px 22px;gap:0;min-height:0}
+#skills .skill-overview{display:grid;grid-template-columns:minmax(0,2.03fr) minmax(285px,1fr);gap:26px;align-items:start}
+#skills .skill-chat{min-width:0;display:flex;flex-direction:column;gap:10px}
+#skills .skill-chat-heading{min-width:0}
+#skills .skill-product{font:700 14px/1.35 var(--sans);color:#335d4a;margin:0 0 3px}
+#skills #skill-case-title{font:700 clamp(20px,2vw,28px)/1.34 var(--serif);letter-spacing:-.012em;color:#254b3a;margin:0}
+html[lang=en] #skills #skill-case-title,html[lang=en] #skills .skill-packages>h3{font-family:Georgia,serif}
+#skills .skill-read-hint{font-size:12px;color:#63766a;line-height:1.4;margin:5px 0 0}
+#skills .skill-chat-frame{display:block;border:0;background:#fff;border-radius:12px;width:100%;min-width:0;height:clamp(265px,calc(94dvh - 195px),690px)}
+#skills .skill-packages{min-width:0;padding:3px 0}
+#skills .skill-packages>h3{font:700 23px/1.4 var(--serif);margin:0 0 3px;color:#254b3a}
+#skills .skill-packages .context{font-size:13px;margin:0 0 9px;line-height:1.5}
+#skills .pkg{grid-template-columns:minmax(0,1fr) auto;padding:17px 0;gap:12px}
+#skills .pkg:last-child{border-bottom:0;padding-bottom:3px}
+#skills .pkg .v10-skill-name{font-size:16px;line-height:1.4;color:#253e30}
+#skills .pkg .v9-skill-use{font-size:13px;line-height:1.5;color:#5d7565}
+#skills .pkg>a{display:inline-flex;justify-content:center;align-items:center;gap:4px;min-width:70px;min-height:42px;padding:8px 9px;font-size:13px;background:#fffdf5;color:#335e47;border:1px solid #aabcaa;border-radius:4px;white-space:nowrap}
+#skills .pkg>a:hover{background:#e8ede1;border-color:#355e46}
+#skills.skill-roomy .skill-overview{grid-template-columns:minmax(0,1fr)}
+#skills.skill-roomy .skill-packages{display:none}
+#skills.skill-roomy .skill-chat-frame{height:clamp(295px,calc(94dvh - 195px),690px)}
+@media(max-width:960px){#skills .skill-overview{gap:20px;grid-template-columns:minmax(0,1.7fr) minmax(265px,1fr)}#skills .skill-body{padding:16px 18px 18px}#skills #skill-case-title{font-size:22px}#skills .skill-packages>h3{font-size:21px}#skills .pkg{padding:14px 0;gap:7px}#skills .pkg .v10-skill-name{font-size:14px}#skills .pkg .v9-skill-use{font-size:12.5px}}
+@media(max-width:720px){#skills{width:100vw;margin:auto auto 0;max-height:95dvh}#skills .skill-overview{grid-template-columns:1fr;gap:21px}#skills .skill-body{padding:13px 14px 20px}#skills .skill-product{font-size:13px}#skills #skill-case-title{font-size:21px}#skills .skill-read-hint{font-size:11.5px}#skills .skill-chat-frame{height:clamp(300px,57dvh,510px)}#skills .skill-packages>h3{font-size:20px}#skills .pkg{padding:12px 0}#skills .pkg>a{min-height:44px}#skills.skill-roomy .skill-chat-frame{height:clamp(290px,calc(95dvh - 170px),750px)}}
